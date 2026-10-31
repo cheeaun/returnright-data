@@ -28,6 +28,39 @@ Each day's entry below is collapsed by default — click a date to expand it. Th
 
 <!-- CHANGELOG:START -->
 <details>
+<summary><b>2026-11-01</b> · 1,483 locations · +13 · −3 · ±1</summary>
+
+- Snapshot size: **1483** locations
+- Added: **13**
+- Removed: **3**
+- Changed: **1**
+
+Added
+- `SGRVM0498` 526 Bukit Batok Street 51, Singapore 650526 (postal: 650526, status: OFFLINE)
+- `SGRVM0502` 422 Jurong West Street 42, Singapore 640422 (postal: 640422, status: MAINTENANCE)
+- `SGRVM0503` JTC Tuas Amenity Centre, 71 Pioneer Rd, Singapore 639591 (postal: 639591, status: MAINTENANCE)
+- `SGRVM0516` JTC Space @ Tuas Biomedical Park, 128 Tuas South Ave 3, Singapore 637370 (postal: 637370, status: offline)
+- `SGRVM0518` 512 Bukit Batok Street 52, Singapore 650512 (postal: 650512, status: MAINTENANCE)
+- `SGRVM0532` 751 Yishun Street 72, Singapore 760751 (postal: 760751, status: MAINTENANCE)
+- `SGRVM0534` JTC The Village, 241 Jalan Ahmad Ibrahim, Singapore 629143 (postal: 629143, status: MAINTENANCE)
+- `SGRVM0536` 20 Senoko Drive, #01-01, Singapore 758207 (postal: 758207, status: MAINTENANCE)
+- `SGRVM0537` JTC 45 Quality Rd, Singapore 618824 (postal: 618824, status: MAINTENANCE)
+- `SGRVM0538` 510 Bukit Batok St 52, Singapore 650510 (postal: 650510, status: MAINTENANCE)
+- `SGRVM0540` JTC Space @ Tuas, 14 Tuas Ave 1, Singapore 639499 (postal: 639499, status: MAINTENANCE)
+- `SGRVM0541` JTC Cleantech One, 1 Cleantech Loop, Singapore 637141 (postal: 637141, status: MAINTENANCE)
+- `SGRVM0547` 440 Jurong West Ave 1, Singapore 640440 (postal: 640440, status: MAINTENANCE)
+
+Removed
+- `B5481031` Giant Beauty World (postal: 588177, status: MAINTENANCE)
+- `B9481019` Block 707 Hougang Avenue 2 (postal: 530707, status: RUNNING)
+- `B9481020` SHENG SIONG 5 STADIUM WALK,  LEISURE PARK KALLANG  (postal: 397693, status: RUNNING)
+
+Changed
+- `SGRVM0496` 51 Soon Lee Road, MPH Event
+  - id: 3271 -> 3345
+</details>
+
+<details>
 <summary><b>2026-10-31</b> · 1,473 locations · +7 · −4 · ±1</summary>
 
 - Snapshot size: **1473** locations
