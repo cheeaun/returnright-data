@@ -28,6 +28,26 @@ Each day's entry below is collapsed by default — click a date to expand it. Th
 
 <!-- CHANGELOG:START -->
 <details>
+<summary><b>2026-11-02</b> · 1,484 locations · +1 · ±1</summary>
+
+- Snapshot size: **1484** locations
+- Added: **1**
+- Removed: **0**
+- Changed: **1**
+
+Added
+- `B5D61110` Block 145 Bishan St 11 (postal: 570145, status: RUNNING)
+
+Changed
+- `SGRVM0496` Penjuru Recreation Centre, 25th October Event Machine 2
+  - address: 51 Soon Lee Road, Singapore 628088, 628088 -> 27 Penjuru Walk, Singapore 608538, 608538
+  - latitude: 1.332814 -> 1.318531
+  - locationName: 51 Soon Lee Road, MPH Event -> Penjuru Recreation Centre, 25th October Event Machine 2
+  - longitude: 103.699565 -> 103.732748
+  - postalCode: 628088 -> 608538
+</details>
+
+<details>
 <summary><b>2026-11-01</b> · 1,483 locations · +13 · −3 · ±1</summary>
 
 - Snapshot size: **1483** locations
