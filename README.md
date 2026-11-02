@@ -28,6 +28,32 @@ Each day's entry below is collapsed by default — click a date to expand it. Th
 
 <!-- CHANGELOG:START -->
 <details>
+<summary><b>2026-11-03</b> · 1,484 locations · +1 · −1 · ±2</summary>
+
+- Snapshot size: **1484** locations
+- Added: **1**
+- Removed: **1**
+- Changed: **2**
+
+Added
+- `B5481031` Giant Beauty World (postal: 588177, status: RUNNING)
+
+Removed
+- `20254609068` Blk 449,Tampines Street 42 (postal: 520449, status: RUNNING)
+
+Changed
+- `SGRVM0496` 51 Soon Lee Road, MPH Event
+  - address: 27 Penjuru Walk, Singapore 608538, 608538 -> 51 Soon Lee Road, Singapore 628088, 628088
+  - id: 3345 -> 3349
+  - latitude: 1.318531 -> 1.332814
+  - locationName: Penjuru Recreation Centre, 25th October Event Machine 2 -> 51 Soon Lee Road, MPH Event
+  - longitude: 103.732748 -> 103.699565
+  - postalCode: 608538 -> 628088
+- `SGRVM0499` Penjuru Recreation Centre, 25th October Event
+  - id: 3318 -> 3350
+</details>
+
+<details>
 <summary><b>2026-11-02</b> · 1,484 locations · +1 · ±1</summary>
 
 - Snapshot size: **1484** locations

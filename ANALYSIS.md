@@ -1,10 +1,10 @@
 # ReturnRight data analysis
 
-_Snapshot: **2026-11-01** · 1,484 locations · `data/latest.json` · as of 1 Nov 2026, 17:32 UTC_
+_Snapshot: **2026-11-02** · 1,484 locations · `data/latest.json` · as of 2 Nov 2026, 17:32 UTC_
 
 ## Summary
 
-The network contains 1,484 locations across 1,432 postal codes. 70.4% are RUNNING. The network has grown by 414 locations (38.7%) since 2026-04-08. The largest postal sectors are S52 (111), S73 (88), S46 (76).
+The network contains 1,484 locations across 1,432 postal codes. 78.5% are RUNNING. The network has grown by 415 locations (38.8%) since 2026-04-08. The largest postal sectors are S52 (110), S73 (88), S46 (76).
 
 ## Current snapshot
 
@@ -34,9 +34,9 @@ config:
 ---
 pie showData
     title "Machines by status — current snapshot (1,484)"
-    "RUNNING": 1045
-    "FULL": 342
-    "ERROR": 54
+    "RUNNING": 1165
+    "FULL": 241
+    "ERROR": 35
     "OFFLINE": 35
     "MAINTENANCE": 7
     "CLEANING": 1
@@ -44,9 +44,9 @@ pie showData
 
 | Status | Count | % |
 | --- | --- | --- |
-| RUNNING | 1,045 | 70.4% |
-| FULL | 342 | 23.0% |
-| ERROR | 54 | 3.6% |
+| RUNNING | 1,165 | 78.5% |
+| FULL | 241 | 16.2% |
+| ERROR | 35 | 2.4% |
 | OFFLINE | 35 | 2.4% |
 | MAINTENANCE | 7 | 0.5% |
 | CLEANING | 1 | 0.1% |
@@ -101,14 +101,14 @@ xychart-beta
     title "Machines by postal district — current snapshot (1,484)"
     x-axis ["D19", "D18", "D23", "D22", "D27", "D16", "D25", "D20", "D14", "D03", "D12", "D05", "D15", "D13", "D10", "D01", "D09", "D28", "D04", "D24", "D08", "D17", "D07", "D02", "D11", "D21", "D06", "D26"]
     y-axis "machines" 0 --> 226
-    bar [196, 173, 146, 141, 114, 104, 92, 70, 69, 50, 50, 49, 30, 28, 25, 19, 19, 17, 16, 16, 13, 11, 10, 7, 7, 6, 5, 1]
+    bar [196, 172, 146, 141, 114, 104, 92, 70, 69, 50, 50, 49, 30, 28, 25, 19, 19, 17, 16, 16, 13, 11, 10, 7, 7, 7, 5, 1]
 ```
 
 ### Top sectors
 
 | Sector | Postal district | Area | Machines | % |
 | --- | --- | --- | --- | --- |
-| S52 | D18 | Pasir Ris, Tampines | 111 | 7.5% |
+| S52 | D18 | Pasir Ris, Tampines | 110 | 7.4% |
 | S73 | D25 | Admiralty, Woodlands, Kranji, Woodgrove | 88 | 5.9% |
 | S46 | D16 | Bedok, Upper East Coast, Eastwood, Kew Drive | 76 | 5.1% |
 | S76 | D27 | Yishun, Sembawang | 76 | 5.1% |
@@ -118,7 +118,7 @@ All postal sectors, with the Singapore postal district each belongs to:
 
 | Sector | Postal district | Area | Machines | % |
 | --- | --- | --- | --- | --- |
-| S52 | D18 | Pasir Ris, Tampines | 111 | 7.5% |
+| S52 | D18 | Pasir Ris, Tampines | 110 | 7.4% |
 | S73 | D25 | Admiralty, Woodlands, Kranji, Woodgrove | 88 | 5.9% |
 | S46 | D16 | Bedok, Upper East Coast, Eastwood, Kew Drive | 76 | 5.1% |
 | S76 | D27 | Yishun, Sembawang | 76 | 5.1% |
@@ -131,7 +131,7 @@ All postal sectors, with the Singapore postal district each belongs to:
 | S65 | D23 | Hillview, Dairy Farm, Bukit Panjang, Choa Chu Kang | 47 | 3.2% |
 | S56 | D20 | Ang Mo Kio, Bishan, Thomson | 46 | 3.1% |
 | S67 | D23 | Hillview, Dairy Farm, Bukit Panjang, Choa Chu Kang | 43 | 2.9% |
-| S60 | D22 | Boon Lay, Jurong, Tuas | 39 | 2.6% |
+| S60 | D22 | Boon Lay, Jurong, Tuas | 38 | 2.6% |
 | S75 | D27 | Yishun, Sembawang | 38 | 2.6% |
 | S12 | D05 | Buona Vista, West Coast, Pasir Panjang, Clementi New Town | 32 | 2.2% |
 | S31 | D12 | Balestier, Toa Payoh, Serangoon | 26 | 1.8% |
@@ -174,22 +174,22 @@ All postal sectors, with the Singapore postal district each belongs to:
 | S17 | D06 | City Hall, Clarke Quay, High Street | 5 | 0.3% |
 | S30 | D11 | Newton, Novena, Watten Estate, Thomson | 5 | 0.3% |
 | S35 | D13 | Macpherson, Potong Pasir, Braddell | 5 | 0.3% |
+| S62 | D22 | Boon Lay, Jurong, Tuas | 5 | 0.3% |
 | S03 | D01 | Boat Quay, Raffles Place, Marina, Cecil, People's Park | 4 | 0.3% |
 | S26 | D10 | Tanglin, Ardmore, Holland, Bukit Timah | 4 | 0.3% |
 | S50 | D17 | Changi Airport, Changi Village, Loyang | 4 | 0.3% |
 | S59 | D21 | Clementi Park, Upper Bukit Timah, Ulu Pandan | 4 | 0.3% |
-| S62 | D22 | Boon Lay, Jurong, Tuas | 4 | 0.3% |
 | S72 | D25 | Admiralty, Woodlands, Kranji, Woodgrove | 4 | 0.3% |
 | S19 | D07 | Beach Road, Bugis, Rochor, Golden Mile | 3 | 0.2% |
 | S22 | D09 | Orchard, Cairnhill, River Valley | 3 | 0.2% |
 | S48 | D16 | Bedok, Upper East Coast, Eastwood, Kew Drive | 3 | 0.2% |
+| S58 | D21 | Clementi Park, Upper Bukit Timah, Ulu Pandan | 3 | 0.2% |
 | S04 | D01 | Boat Quay, Raffles Place, Marina, Cecil, People's Park | 2 | 0.1% |
 | S06 | D01 | Boat Quay, Raffles Place, Marina, Cecil, People's Park | 2 | 0.1% |
 | S07 | D02 | Chinatown, Tanjong Pagar, Anson | 2 | 0.1% |
 | S25 | D10 | Tanglin, Ardmore, Holland, Bukit Timah | 2 | 0.1% |
 | S28 | D11 | Newton, Novena, Watten Estate, Thomson | 2 | 0.1% |
 | S45 | D15 | East Coast, Marine Parade, Katong, Joo Chiat, Amber Road | 2 | 0.1% |
-| S58 | D21 | Clementi Park, Upper Bukit Timah, Ulu Pandan | 2 | 0.1% |
 | S49 | D17 | Changi Airport, Changi Village, Loyang | 1 | 0.1% |
 | S66 | D23 | Hillview, Dairy Farm, Bukit Panjang, Choa Chu Kang | 1 | 0.1% |
 | S78 | D26 | Mandai, Upper Thomson, Springleaf | 1 | 0.1% |
@@ -199,8 +199,8 @@ All postal sectors, with the Singapore postal district each belongs to:
 
 | Metric | Value |
 | --- | --- |
-| Top 5 postal sectors | 419 (28.2%) |
-| Top 10 postal sectors | 713 (48.0%) |
+| Top 5 postal sectors | 418 (28.2%) |
+| Top 10 postal sectors | 712 (48.0%) |
 | Largest postal district | **D19** — 196 (13.2%) |
 | Largest postcode | **698924** — 5 |
 | Average machines per postal code | 1.04 |
@@ -218,19 +218,19 @@ All postal sectors, with the Singapore postal district each belongs to:
 | Unknown opening hours | 450 |
 | Unmapped postal sectors | 0 |
 
-## History (208 snapshots · 2026-04-08 → 2026-11-01)
+## History (209 snapshots · 2026-04-08 → 2026-11-02)
 
 | Metric | Value |
 | --- | --- |
 | First snapshot | 1,069 |
-| Current snapshot | 1,483 |
-| Net change | +414 |
-| Growth since first snapshot | 38.7% |
+| Current snapshot | 1,484 |
+| Net change | +415 |
+| Growth since first snapshot | 38.8% |
 | Average net change | 1.99 locations per snapshot |
-| Average locations per snapshot | 1,213 |
-| Gross churn | 75.5% |
+| Average locations per snapshot | 1,214 |
+| Gross churn | 75.6% |
 | Minimum | 1,069 (2026-04-08) |
-| Maximum | 1,483 (2026-11-01) |
+| Maximum | 1,484 (2026-11-02) |
 
 - Best month: **2026-09 (+92)**
 - Largest removal month: **2026-08 (−91 removed)**
@@ -239,9 +239,9 @@ All postal sectors, with the Singapore postal district each belongs to:
 
 | Metric | Total |
 | --- | --- |
-| Added | 608 |
+| Added | 609 |
 | Removed | 199 |
-| Changed | 12,845 |
+| Changed | 12,846 |
 | No-change days | 58 |
 
 ### Machines over time
@@ -256,8 +256,8 @@ config:
 xychart-beta
     title "Snapshot count by month (end of month)"
     x-axis ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"]
-    y-axis "machines" 0 --> 1706
-    line [1069, 1090, 1152, 1206, 1283, 1375, 1473, 1483]
+    y-axis "machines" 0 --> 1707
+    line [1069, 1090, 1152, 1206, 1283, 1375, 1473, 1484]
 ```
 
 ### Monthly change
@@ -273,7 +273,7 @@ xychart-beta
     title "Net change per month"
     x-axis ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"]
     y-axis "machines" 0 --> 106
-    bar [0, 20, 62, 43, 75, 92, 77, 0]
+    bar [0, 20, 62, 43, 75, 92, 77, 1]
 ```
 
 | Month | Start → End | Added | Removed | Net |
@@ -285,7 +285,7 @@ xychart-beta
 | 2026-08 | 1,208 → 1,283 | 168 | 91 | +75 |
 | 2026-09 | 1,283 → 1,375 | 141 | 49 | +92 |
 | 2026-10 | 1,396 → 1,473 | 102 | 4 | +77 |
-| 2026-11 | 1,483 → 1,483 | 14 | 4 | 0 |
+| 2026-11 | 1,483 → 1,484 | 15 | 4 | +1 |
 
 ### Most active days
 
