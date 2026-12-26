@@ -8,15 +8,56 @@ const BASE_URL = "https://returnright.sg";
 const API_BASE = `${BASE_URL}/px-api`;
 const locationsUrl = (suffix = "") => `${API_BASE}/locations${suffix}`;
 
-function baseHeaders(extra = {}) {
+// The API gateway has blocked non-browser user-agents with 403 before.
+// Try a normal desktop browser UA first, then fall back to other common ones.
+const USER_AGENTS = [
+  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Safari/605.1.15",
+  "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:133.0) Gecko/20100101 Firefox/133.0",
+];
+
+function baseHeaders(userAgent, extra = {}) {
   return {
-    "user-agent":
-      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    accept: "application/json",
+    "user-agent": userAgent,
+    accept: "application/json, text/plain, */*",
     "x-bcrs-client": "web",
     referer: `${BASE_URL}/px/`,
+    origin: BASE_URL,
     ...extra,
   };
+}
+
+// Once a user-agent works, keep using it for the rest of the run so the
+// token request and locations request stay consistent.
+let preferredUaIndex = 0;
+
+// Fetch with user-agent fallback when the gateway rejects a UA (403).
+async function fetchWithUaFallback(url, context, extraHeaders = {}) {
+  let lastError;
+  for (let i = preferredUaIndex; i < USER_AGENTS.length; i++) {
+    const ua = USER_AGENTS[i];
+    let response;
+    try {
+      response = await fetch(url, { headers: baseHeaders(ua, extraHeaders) });
+    } catch (error) {
+      lastError = error;
+      console.error(`${context} attempt ${i + 1}/${USER_AGENTS.length} network error (${error.message}), trying next user-agent...`);
+      continue;
+    }
+    if (response.status === 403 && i < USER_AGENTS.length - 1) {
+      console.error(
+        `${context} attempt ${i + 1}/${USER_AGENTS.length} blocked (HTTP 403), trying next user-agent...`,
+      );
+      continue;
+    }
+    if (!response.ok) {
+      await throwHttp(url, context, response);
+    }
+    preferredUaIndex = i;
+    return response;
+  }
+  throw new Error(`${context} failed after trying ${USER_AGENTS.length - preferredUaIndex} user-agent(s): ${lastError?.message ?? "unknown error"}`);
 }
 
 async function throwHttp(url, context, response) {
@@ -42,12 +83,7 @@ async function readJson(url, context, response) {
 
 async function fetchMapToken() {
   const url = locationsUrl("/access-token");
-  const response = await fetch(url, {
-    headers: baseHeaders(),
-  });
-  if (!response.ok) {
-    await throwHttp(url, "token request", response);
-  }
+  const response = await fetchWithUaFallback(url, "token request");
   const body = await readJson(url, "token request", response);
   const token = body?.data?.token;
   if (!token) {
@@ -78,12 +114,9 @@ function isUsableLocation(item) {
 
 async function fetchLocations(token) {
   const url = locationsUrl();
-  const response = await fetch(url, {
-    headers: baseHeaders({ "x-bcrs-map-token": token }),
+  const response = await fetchWithUaFallback(url, "locations request", {
+    "x-bcrs-map-token": token,
   });
-  if (!response.ok) {
-    await throwHttp(url, "locations request", response);
-  }
   const body = await readJson(url, "locations request", response);
   if (!Array.isArray(body?.data)) {
     throw new Error(`Unexpected body for ${url}: ${JSON.stringify(body).slice(0, 200)}`);
