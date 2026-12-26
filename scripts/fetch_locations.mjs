@@ -10,7 +10,8 @@ const locationsUrl = (suffix = "") => `${API_BASE}/locations${suffix}`;
 
 function baseHeaders(extra = {}) {
   return {
-    "user-agent": "Mozilla/5.0 (rr/1.0)",
+    "user-agent":
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     accept: "application/json",
     "x-bcrs-client": "web",
     referer: `${BASE_URL}/px/`,

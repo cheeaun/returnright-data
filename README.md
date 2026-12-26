@@ -28,6 +28,304 @@ Each day's entry below is collapsed by default — click a date to expand it. Th
 
 <!-- CHANGELOG:START -->
 <details>
+<summary><b>2026-12-26</b> · 1,487 locations · +47 · −44 · ±78</summary>
+
+- Snapshot size: **1487** locations
+- Added: **47**
+- Removed: **44**
+- Changed: **78**
+
+Added
+- `20254508916` FairPrice SingPost Centre (postal: 408600, status: RUNNING)
+- `20254609068` Blk 449,Tampines Street 42 (postal: 520449, status: RUNNING)
+- `20254609076` Blk 406,Tampines Street 41 (postal: 520406, status: RUNNING)
+- `20254909972` Costa Grove Blk 588C Pasir Ris Drive 3 (postal: 513588, status: RUNNING)
+- `20255010463` SCARLETT@PASIR RIS MALL (postal: 519612, status: RUNNING)
+- `20261515337` Costa Grove Blk 590C Pasir ris drive 3 (postal: 513590, status: RUNNING)
+- `20261515344` Changi Airport Terminal 2 (Transit Area) (postal: 819643, status: RUNNING)
+- `20261515345` Changi Airport Terminal 3 (Transit Area) (postal: 819663, status: RUNNING)
+- `20261615465` Changi Village Hawker Centre (postal: 500002, status: RUNNING)
+- `20261615468` ComfortDelgro Driving Centre, 205 Ubi Avenue 4 (postal: 408805, status: RUNNING)
+- `20261615469` Costa Grove Blk 587A Pasir ris drive 3 (postal: 511587, status: RUNNING)
+- `20262715894` Changi Airport Terminal 1 (Transit Area) (postal: 819642, status: RUNNING)
+- `20262715895` Cold Storage Tai Seng (postal: 539775, status: RUNNING)
+- `20262715897` Changi Airport Terminal 4 (Transit Area) (postal: 819665, status: RUNNING)
+- `B5D61097` 18 Cross Street (postal: 048423, status: RUNNING)
+- `B5D61100` Sentosa Beach Station (postal: 098604, status: RUNNING)
+- `B5D61102` The Pinnacle@Duxton Block 1G (postal: 085201, status: RUNNING)
+- `B5D61105` PSA Pasir Panjang Terminal Building 3 (postal: 117404, status: RUNNING)
+- `B5D61106` Amoy Street Food Centre (postal: 069111, status: RUNNING)
+- `B5D61108` The Pinnacle@Duxton Block 1B (postal: 085201, status: RUNNING)
+- `B5D61109` Commonwealth Crescent Market (postal: 149644, status: RUNNING)
+- `B5D61111` Tiong Bahru Market (postal: 168898, status: RUNNING)
+- `B5D61114` The Kallang (postal: 397629, status: RUNNING)
+- `B5D61115` Golden Mile Food Centre (postal: 199583, status: FULL)
+- `B5D61119` Beo Crescent Market (postal: 169982, status: RUNNING)
+- `B5D61121` Tanjong Pagar Plaza (Blk 4) (postal: 082004, status: RUNNING)
+- `B5D61123` The Kallang (postal: 397629, status: RUNNING)
+- `B5D61124` Toa Payoh HDB Hub (postal: 310480, status: RUNNING)
+- `B5D61125` Great World City (postal: 237994, status: RUNNING)
+- `B5D61126` Toa Payoh HDB Hub (postal: 310480, status: RUNNING)
+- `B5D61132` North Bridge Road Market & Food Centre (postal: 198783, status: RUNNING)
+- `B9051001` Chinatown Complex Market (postal: 050335, status: RUNNING)
+- `B9051021` Tannery Lodge 1 (postal: 347722, status: RUNNING)
+- `B9481019` Block 707 Hougang Avenue 2 (postal: 530707, status: RUNNING)
+- `B9481020` SHENG SIONG 5 STADIUM WALK,  LEISURE PARK KALLANG (postal: 397693, status: RUNNING)
+- `SGRVM0514` Sri Annai Minimart Pte Ltd, 15 Tuas View Loop, Singapore 637681 (postal: 637681, status: RUNNING)
+- `SGRVM0520` Asam Tree, 500 Old Choa Chu Kang Rd, Sungei Tengah Lodge (postal: 698924, status: RUNNING)
+- `SGRVM0523` 547 Choa Chu Kang Street 52, Singapore 680547 (postal: 680547, status: RUNNING)
+- `SGRVM0554` 841 Yishun Street 81, Singapore 760841 (postal: 760841, status: RUNNING)
+- `SGRVM0559` Kian Teck Hostel, 32 Kian Teck Ave, Singapore 628922 (postal: 628922, status: ERROR)
+- `SGRVM0561` Prime Supermarket 139 Tengah Garden Ave (postal: 690139, status: RUNNING)
+- `SGRVM0562` TAMAN JURONG MARKET & FOOD CENTRE (2) (postal: 618499, status: RUNNING)
+- `SGRVM0563` Acacia Lodge, 540 Bukit Batok Street 23, Singapore 659553 (postal: 659533, status: RUNNING)
+- `SGRVM0564` Alaunia Lodge, 60 Admiralty Road West, Singapore 759956 (postal: 759956, status: RUNNING)
+- `SGRVM0565` Golden Hung Ho Food Court, 7 Toh Guan Road East, #01-09/10/11, Singapore 608599 (postal: 608599, status: RUNNING)
+- `SGRVM0578` JTC, 20 Woodlands Link, Singapore 738733 (postal: 738733, status: RUNNING)
+- `SGRVM0579` The JTC Summit, 8 Jurong Town Hall Rd, Singapore 609434 (postal: 609434, status: RUNNING)
+
+Removed
+- `20254609243` Blk 808C, Chai Chee Road (postal: 463808, status: RUNNING)
+- `20254809590` Blk 36, Cassia Crescent (postal: 390036, status: RUNNING)
+- `20254809789` Blk 42, Cassia Crescent (postal: 390042, status: RUNNING)
+- `20254909825` Blk 52, Cassia Crescent (postal: 390052, status: RUNNING)
+- `20261515332` SCARLETT@PASIR RIS MALL (postal: 519612, status: RUNNING)
+- `B5052360` FairPrice Shaw Plaza (postal: 329783, status: RUNNING)
+- `B5052370` FairPrice Blk 476 Upper Serangoon View (postal: 530476, status: RUNNING)
+- `B5481017` FairPrice Kallang Bahru (postal: 330071, status: RUNNING)
+- `B5481025` Cold Storage UE Square (postal: 239917, status: FULL)
+- `B5481056` FairPrice Chinatown Point (postal: 059413, status: OFFLINE)
+- `B9481047` Masjid Sultan Mosque (postal: 198833, status: MAINTENANCE)
+- `SGRVM0036` 505 Choa Chu Kang Street 51 (postal: 680505, status: RUNNING)
+- `SGRVM0037` 437 Fajar Rd, Block 437 (postal: 670437, status: RUNNING)
+- `SGRVM0065` 439 Yishun Ave 11, Singapore 760439 (postal: 760439, status: RUNNING)
+- `SGRVM0066` 340 Choa Chu Kang Loop (postal: 680340, status: RUNNING)
+- `SGRVM0067` 464 Jurong West Street 41 (postal: 640464, status: RUNNING)
+- `SGRVM0068` 413 Saujana Rd (postal: 670413, status: RUNNING)
+- `SGRVM0110` FairPrice Sembawang Shopping Centre (postal: 758459, status: RUNNING)
+- `SGRVM0111` FairPrice Blk 849 Yishun Ring Road (postal: 760849, status: RUNNING)
+- `SGRVM0120` Cold Storage Hill View (postal: 667979, status: RUNNING)
+- `SGRVM0122` 950 Jurong West Street 91 (postal: 640950, status: RUNNING)
+- `SGRVM0123` FairPrice Northpoint City (postal: 768019, status: RUNNING)
+- `SGRVM0124` BISMILLAH MINIMART 32 MANDAI (postal: 729939, status: RUNNING)
+- `SGRVM0125` FairPrice 498 Jurong West St 41 (postal: 640498, status: FULL)
+- `SGRVM0158` 477 Sembawang Drive (postal: 750477, status: MAINTENANCE)
+- `SGRVM0243` 120 Yishun Ring Rd (postal: 760120, status: FULL)
+- `SGRVM0244` 708 Woodlands Drive 70 (postal: 730708, status: RUNNING)
+- `SGRVM0245` 604 Yishun Street 61 (postal: 760604, status: FULL)
+- `SGRVM0246` 334 Sembawang Close (postal: 750334, status: FULL)
+- `SGRVM0279` 8 Marsiling Drive (postal: 730008, status: FULL)
+- `SGRVM0390` Senja Hawker Centre (postal: 677632, status: RUNNING)
+- `SGRVM0399` Bukit Batok West Hawker Centre (postal: 650469, status: RUNNING)
+- `SGRVM0492` 404 Jurong West Street 42, Singapore 640404 (postal: 640404, status: RUNNING)
+- `SGRVM0494` 433C Bukit Batok West Ave. 8, Singapore 653433 (postal: 653433, status: FULL)
+- `SGRVM0495` 482 Yishun Ave 6, Singapore 762482 (postal: 762482, status: RUNNING)
+- `SGRVM0496` 51 Soon Lee Road, MPH Event (postal: 628088, status: RUNNING)
+- `SGRVM0499` Penjuru Recreation Centre, 25th October Event (postal: 608538, status: OFFLINE)
+- `SGRVM0528` JTC Woodlands North Coast, Singapore 737663 (postal: 737663, status: FULL)
+- `SGRVM0529` 224B Tengah Garden Ave, Singapore 692224 (postal: 692224, status: RUNNING)
+- `SGRVM0530` 263 Jurong East St 24, Singapore 600263 (postal: 600263, status: RUNNING)
+- `SGRVM0535` 187C Marsiling Rd, Singapore 733187 (postal: 733187, status: RUNNING)
+- `SGRVM0537` JTC 45 Quality Rd, Singapore 618824 (postal: 618824, status: RUNNING)
+- `SGRVM0538` 510 Bukit Batok St 52, Singapore 650510 (postal: 650510, status: RUNNING)
+- `SGRVM0555` 131 Yishun Street 11, Singapore 760131 (postal: 760131, status: RUNNING)
+
+Changed
+- `20254709346` Blk 701, Bedok Reservoir Road
+  - latitude: 1.337919 -> 1.337663
+  - longitude: 103.918600 -> 103.918647
+- `20254709516` Blk 518, Bedok North Ave 2
+  - latitude: 1.331881 -> 1.331549
+  - longitude: 103.928900 -> 103.928755
+- `20254709541` Blk 514, Bedok North Ave 2
+  - address: Blk 514, Bedok North Ave 2, 460513 -> Blk 514, Bedok North Ave 2, 460514
+  - postalCode: 460513 -> 460514
+- `20254809802` FairPrice Katong Village Hotel
+  - locationName: FairPrice Katong V -> FairPrice Katong Village Hotel
+- `20254909876` Fairprice Finest Jewel Changi Airport
+  - locationName: Fairprice Jewel -> Fairprice Finest Jewel Changi Airport
+- `20254909878` FairPrice Xtra Changi Business Park
+  - locationName: FairPrice Changi Business Park -> FairPrice Xtra Changi Business Park
+- `20254909879` FairPrice Finest Paya Lebar Quarter
+  - locationName: FairPrice Paya Lebar Quarter -> FairPrice Finest Paya Lebar Quarter
+- `20254909882` FairPrice Xtra Parkway Parade
+  - locationName: FairPrice Parkway Parade -> FairPrice Xtra Parkway Parade
+- `20254909888` CS Fresh Parkway Parade
+  - locationName: Cold Storage Parkway Parade -> CS Fresh Parkway Parade
+- `20254909889` LIONCITY BAIHUI SUPERMARKET PTE. LTD.
+  - address: 349 Geylang Road, Singapore, 389370 -> 347, geylang road, 389370
+  - locationName: Lion City Supermarket Geylang Road -> LIONCITY BAIHUI SUPERMARKET PTE. LTD.
+- `20255010200` CS Fresh i12 Katong
+  - locationName: Cold Storage i12 Katong -> CS Fresh i12 Katong
+- `20255010203` FairPrice Finest 6 Marine Parade Central
+  - locationName: FairPrice Marine Parade -> FairPrice Finest 6 Marine Parade Central
+- `20255010220` FairPrice Finest Changi Airport T3
+  - locationName: FairPrice Changi Airport T3 -> FairPrice Finest Changi Airport T3
+- `20255010445` FairPrice Finest Bedok Mall
+  - locationName: FairPrice Bedok Mall -> FairPrice Finest Bedok Mall
+- `20255010456` CS Fresh Siglap V
+  - locationName: Cold Storage Siglap V -> CS Fresh Siglap V
+- `20255010458` FairPrice Finest Century Square Shopping Mall
+  - locationName: FairPrice Century Square Shopping Mall -> FairPrice Finest Century Square Shopping Mall
+- `20261515329` 85 Fengshan Centre
+  - rvm_remarks: "" -> Located at the centre of the market, toward to the non-food stalls. 
+- `B5052353` FairPrice Xtra Blk 712 Ang Mo Kio Avenue 6
+  - locationName: FairPrice Blk 712 Ang Mo Kio Avenue 6 -> FairPrice Xtra Blk 712 Ang Mo Kio Avenue 6
+- `B5052364` CS Fresh Plaza Singapura
+  - locationName: Cold Storage Plaza Singapura -> CS Fresh Plaza Singapura
+- `B5052367` FairPrice Finest Serangoon Garden myVillage
+  - locationName: FairPrice Serangoon Garden myVillage -> FairPrice Finest Serangoon Garden myVillage
+- `B5052372` CS Fresh Raffles City
+  - locationName: Cold Storage Raffles City -> CS Fresh Raffles City
+- `B5052471` Jasons Deli Marina Bay Sands
+  - locationName: Cold Storage Marina Bay Sands -> Jasons Deli Marina Bay Sands
+- `B5052473` FairPrice Xtra VivoCity
+  - rvm_remarks: This machine is popular and can get busy. If there's a queue or the bin is full, your next best option nearby is Marks & Spencer VivoCity, #01-46. Check its status before heading over. Located near the ATMs and the checkout, by the drop-off area. -> This machine is located on L1 after the checkout counters, near the drop off point and the ATMs. It is popular and can get busy, if there's a queue or the bin is full, your next best option nearby is Marks & Spencer VivoCity, #01-46. Check it’s status before heading over.  
+- `B5052485` CS Fresh Bugis Junction
+  - locationName: Cold Storage Bugis Junction -> CS Fresh Bugis Junction
+- `B5052503` FairPrice Xtra Hougang One
+  - locationName: FairPrice Hougang One -> FairPrice Xtra Hougang One
+- `B5052506` CS Fresh Holland Road Shopping Centre
+  - locationName: Cold Storage Holland Village -> CS Fresh Holland Road Shopping Centre
+- `B5052507` CS Fresh New Bahru
+  - locationName: Cold Storage New Bahru -> CS Fresh New Bahru
+- `B5052548` Block 20 Telok Blangah Crescent
+  - address: 20 Telok Blangeh Crescent, 090020 -> 20 Telok Blangeh Crescent, 090032
+  - postalCode: 090020 -> 090032
+- `B5052565` CS Fresh Great World City
+  - locationName: Cold Storage Great World City -> CS Fresh Great World City
+- `B5052631` Block 8 Jalan Bukit Ho Swee
+  - rvm_remarks: "" -> From 11 December 2026 to 5 February 2027, this Return Right machine will trial shorter opening hours. You can return your containers after 10pm at: Tiong Bahru Market, Zion Riverside Food Centre and Beo Crescent Market that are open 24 hrs. Check their status before heading over.
+  - rvmOpeningHours: Mon - Sun:  24 Hrs -> Mon – Sun: 8am – 10pm 
+- `B5052635` FairPrice Finest Seletar Mall
+  - locationName: FairPrice Seletar Mall -> FairPrice Finest Seletar Mall
+- `B5052637` FairPrice Finest Punggol Coast Mall
+  - locationName: FairPrice Punggol Coast Mall -> FairPrice Finest Punggol Coast Mall
+- `B5052918` FairPrice Finest Hougang Mall
+  - address: 90 Hougang Ave 10, #B1-07 Hougang Mall, 538766 -> #B1-07 Hougang Mall 90 Hougang Ave 10 (538766), 538766
+  - latitude: 1.372723 -> 1.372500
+  - locationName: Fair Price Hougang Mall -> FairPrice Finest Hougang Mall
+  - longitude: 103.893806 -> 103.893800
+- `B5052937` SHENG SIONG BLK 181 HOUGANG STREET 13
+  - address: 200 UPPER THOMSON RD, #B1-01, THOMSON IMPERIAL COURT, 574424 -> BLK 181 HOUGANG STREET 13 #02-01, 530181
+  - latitude: 1.351676 -> 1.348594
+  - locationName: SHENG SIONG THOMSON IMPERIAL COURT -> SHENG SIONG BLK 181 HOUGANG STREET 13
+  - longitude: 103.836111 -> 103.887142
+  - postalCode: 574424 -> 530181
+- `B5481006` FairPrice Finest ZhongShan Park
+  - locationName: FairPrice ZhongShan Park -> FairPrice Finest ZhongShan Park
+- `B5481018` FairPrice Toa Payoh Hub
+  - rvm_remarks: Located just outside the supermarket entrance. -> This machine is popular and can get busy. If there's a queue or the bin is full, your next best options are the two machines at the entrance of Gourmet Paradise, Basement 1, HDB Hub, in the same building. Check their status before heading over. This machine is located just outside the supermarket entrance.
+- `B5481023` FairPrice Finest Thomson Plaza
+  - locationName: FairPrice Thomson Plaza -> FairPrice Finest Thomson Plaza
+- `B5481026` CS Fresh United Square
+  - locationName: Cold Storage United Square -> CS Fresh United Square
+- `B5481028` FairPrice Finest Bukit Timah Plaza
+  - locationName: FairPrice Bukit Timah Plaza -> FairPrice Finest Bukit Timah Plaza
+- `B5481030` Marks & Spencer LANDMARK Orchard
+  - address: 501 Orchard Rd, #01 - 01 Wheelock Place, 238880 -> 501 Orchard Rd, #01 - 01 ,LANDMARK Orchard, 238880
+  - locationName: Marks & Spencer Wheelock Place -> Marks & Spencer LANDMARK Orchard
+- `B5481038` CS Fresh Gold Tanglin Mall
+  - locationName: Cold Storage Tanglin Mall -> CS Fresh Gold Tanglin Mall
+- `B5481055` FairPrice Xtra Nex Mall
+  - address: 23 Serangoon Central #03-42 Nex Mall , 556083 -> 23 Serangoon Central #03-42 Nex Mall, 556083
+  - locationName: FairPrice Nex Mall -> FairPrice Xtra Nex Mall
+- `B5481066` CS Fresh Cluny Court
+  - locationName: Cold Storage Cluny Court -> CS Fresh Cluny Court
+- `B5481067` Jasons Deli by Cold Storage Marina Bay Link Mall
+  - locationName: Cold Storage Marina Bay Link Mall -> Jasons Deli by Cold Storage Marina Bay Link Mall
+- `B5481074` CS Fresh Chancery Court
+  - locationName: Cold Storage Chancery Court -> CS Fresh Chancery Court
+- `B5481091` Block 93 Whampoa Drive
+  - rvm_remarks: "" -> From 11 December 2026 to 5 February 2027, this Return Right machine will trial shorter opening hours. You can return your containers after 10pm at: Whampoa Market, FairPrice Lorong Limau and 120 McNair Road that are open 24 hrs. Check their status before heading over.
+  - rvmOpeningHours: Mon - Sun:  24 Hrs -> Mon - Sun:  8am-10pm
+- `B5481102` FairPrice Xtra AMK Hub
+  - locationName: FairPrice AMK Hub -> FairPrice Xtra AMK Hub
+- `B5481104` CS Fresh Gold Paragon
+  - locationName: Cold Storage Paragon -> CS Fresh Gold Paragon
+- `B5481120` FairPrice Finest Hougang 202
+  - locationName: FairPrice Hougang 202 -> FairPrice Finest Hougang 202
+- `B5481129` CS Fresh The Star Vista
+  - locationName: Cold Storage Star Vista -> CS Fresh The Star Vista
+- `B5481143` FairPrice Finest Holland V
+  - locationName: FairPrice Holland V -> FairPrice Finest Holland V
+- `B5481144` FairPrice Finest Dunearn Village
+  - locationName: FairPrice Dunearn Village -> FairPrice Finest Dunearn Village
+- `B5481156` CS Fresh Guthrie House
+  - locationName: Cold Storage Guthrie House -> CS Fresh Guthrie House
+- `B5481158` CS Fresh Greenwich V
+  - locationName: Cold Storage Greenwich -> CS Fresh Greenwich V
+- `B5481173` CS Fresh One Holland Village
+  - locationName: Cold Storage One Holland Village -> CS Fresh One Holland Village
+- `B5481185` Block 15 Joo Seng Road
+  - rvm_remarks: "" -> Near the letter boxes
+- `B5481197` Telok Blangah Rise Market
+  - address: 36 Telok Blangah Rise, 090036 -> 32 Telok Blangah Rise, 090032
+  - postalCode: 090036 -> 090032
+- `B5D61013` FairPrice Finest Punggol Waterway Point
+  - locationName: FairPrice Punggol Waterway Point -> FairPrice Finest Punggol Waterway Point
+- `B5D61061` FairPrice Finest 12 Greenwood Ave
+  - locationName: FairPrice 12 Greenwood Ave -> FairPrice Finest 12 Greenwood Ave
+- `B9051004` FairPrice Finest Woodleigh Mall
+  - address: 11 Bidadari Park Drive, B1-32/33, The Woodleigh Mall , 367803 -> 11 Bidadari Park Drive, B1-32/33, The Woodleigh Mall, 367803
+  - locationName: FairPrice Woodleigh Mall -> FairPrice Finest Woodleigh Mall
+- `SGRVM0099` FairPrice Finest Wisteria Mall
+  - locationName: FairPrice Wisteria Mall -> FairPrice Finest Wisteria Mall
+- `SGRVM0118` FairPrice Finest Causeway Point
+  - locationName: FairPrice Causeway Point -> FairPrice Finest Causeway Point
+- `SGRVM0127` Ajmal Trade Mart -  Kranji Lodge One
+  - rvmOpeningHours: Mon - Sun:  05:30 AM - 11:30 PM -> Mon - Sat:  05:30 AM - 11:30 PM, Sun: 09.30 AM - 11.30PM
+- `SGRVM0134` FairPrice Xtra Jurong Point
+  - locationName: FairPrice Jurong Point -> FairPrice Xtra Jurong Point
+- `SGRVM0147` FairPrice Finest Block 4 Le Quest
+  - locationName: FairPrice Le Quest -> FairPrice Finest Block 4 Le Quest
+- `SGRVM0156` FairPrice Finest Woodgrove
+  - locationName: FairPrice Woodgrove -> FairPrice Finest Woodgrove
+- `SGRVM0168` Nawas Global - Tuas South Dormitory
+  - address: NO.70 TUAS SOUTH AVENUE 1, #01-40 TUAS VIEW DORMITORY, 637285 -> NO.3 TUAS SOUTH STREET 12, #01-16 TUAS SOUTH DORMITORY, 636947
+  - id: 2557 -> 3409
+  - latitude: 1.314760 -> 1.271640
+  - locationName: Ajmal Super Market - Tuas View Dormitory -> Nawas Global - Tuas South Dormitory
+  - longitude: 103.626600 -> 103.633500
+  - postalCode: 637285 -> 636947
+  - rvmOpeningHours: Mon - Sun:  05:30 AM - 11:30 PM -> null
+- `SGRVM0184` FairPrice Finest Dairy Farm Residences
+  - locationName: FairPrice Dairy Farm Residences -> FairPrice Finest Dairy Farm Residences
+- `SGRVM0198` Bazaar Westlite Toh Guan Dormitory
+  - latitude: 1.379920 -> 1.336430
+  - longitude: 103.764357 -> 103.751800
+- `SGRVM0252` 785A Woodlands Rise, Singapore 731785
+  - address: 784C Woodlands Rise , 733784 -> 785A Woodlands Rise, 731785
+  - latitude: 1.445931 -> 1.446586
+  - locationName: 784C Woodlands Rise  -> 785A Woodlands Rise, Singapore 731785
+  - longitude: 103.805305 -> 103.804913
+  - postalCode: 733784 -> 731785
+- `SGRVM0355` RAJ AGRO Kranji
+  - address: 11 KRANJI CLOSE #01-17/18, 737673 -> 11 KRANJI CLOSE #01-17/18/19, 737673
+  - locationName: Raj Agro Kranji -> RAJ AGRO Kranji
+- `SGRVM0357` FairPrice Finest Yew Tee Mrt
+  - locationName: FairPrice Yew Tee Mrt -> FairPrice Finest Yew Tee Mrt
+- `SGRVM0363` FairPrice Xtra JEM
+  - locationName: FairPrice JEM -> FairPrice Xtra JEM
+- `SGRVM0377` FairPrice Finest Bukit Panjang Plaza
+  - locationName: FairPrice Bukit Panjang Plaza -> FairPrice Finest Bukit Panjang Plaza
+- `SGRVM0422` Sembawang Recreation Centre
+  - latitude: 1.458517 -> 1.458142
+  - longitude: 103.819277 -> 103.821826
+- `SGRVM0431` 109A Canberra Walk, Singapore 751109
+  - address: 708 Clementi West Street 2, 120708 -> 109A Canberra Walk, 751109
+  - id: 3013 -> 3406
+  - latitude: 1.305726 -> 1.448142
+  - locationName: 708 Clementi West Street 2 -> 109A Canberra Walk, Singapore 751109
+  - longitude: 103.761857 -> 103.830092
+  - postalCode: 120708 -> 751109
+- `SGRVM0472` 112 Jurong East Street 13, Singapore 600112
+  - rvm_remarks: "" -> From 23 Dec 2026 to 10 Feb 2027, this Return Right machine will trial shorter opening hours. You can return your containers after 10pm at: 22A Jurong East Street 21, 214 Jurong East Street 21, 102 Jurong East St 13 that are open 24 hrs. Check their status before heading over.
+- `SGRVM0508` Asam Tree, 500 Old Choa Chu Kang Rd, Sungei Tengah Lodge
+  - locationName: 500 Old Choa Chu Kang Rd, Asam Tree, Singapore 698924 -> Asam Tree, 500 Old Choa Chu Kang Rd, Sungei Tengah Lodge
+</details>
+
+<details>
 <summary><b>2026-11-03</b> · 1,484 locations · +1 · −1 · ±2</summary>
 
 - Snapshot size: **1484** locations
