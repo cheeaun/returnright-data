@@ -28,11 +28,11 @@ Each day's entry below is collapsed by default — click a date to expand it. Th
 
 <!-- CHANGELOG:START -->
 <details>
-<summary><b>2026-12-26</b> · 1,487 locations · +47 · −44 · ±78</summary>
+<summary><b>2026-12-27</b> · 1,488 locations · +50 · −46 · ±78</summary>
 
-- Snapshot size: **1487** locations
-- Added: **47**
-- Removed: **44**
+- Snapshot size: **1488** locations
+- Added: **50**
+- Removed: **46**
 - Changed: **78**
 
 Added
@@ -57,25 +57,28 @@ Added
 - `B5D61106` Amoy Street Food Centre (postal: 069111, status: RUNNING)
 - `B5D61108` The Pinnacle@Duxton Block 1B (postal: 085201, status: RUNNING)
 - `B5D61109` Commonwealth Crescent Market (postal: 149644, status: RUNNING)
-- `B5D61111` Tiong Bahru Market (postal: 168898, status: RUNNING)
+- `B5D61111` Tiong Bahru Market (postal: 168898, status: FULL)
 - `B5D61114` The Kallang (postal: 397629, status: RUNNING)
 - `B5D61115` Golden Mile Food Centre (postal: 199583, status: FULL)
-- `B5D61119` Beo Crescent Market (postal: 169982, status: RUNNING)
-- `B5D61121` Tanjong Pagar Plaza (Blk 4) (postal: 082004, status: RUNNING)
+- `B5D61119` Beo Crescent Market (postal: 169982, status: FULL)
+- `B5D61121` Tanjong Pagar Plaza (Blk 4) (postal: 082004, status: FULL)
 - `B5D61123` The Kallang (postal: 397629, status: RUNNING)
 - `B5D61124` Toa Payoh HDB Hub (postal: 310480, status: RUNNING)
 - `B5D61125` Great World City (postal: 237994, status: RUNNING)
 - `B5D61126` Toa Payoh HDB Hub (postal: 310480, status: RUNNING)
 - `B5D61132` North Bridge Road Market & Food Centre (postal: 198783, status: RUNNING)
 - `B9051001` Chinatown Complex Market (postal: 050335, status: RUNNING)
-- `B9051021` Tannery Lodge 1 (postal: 347722, status: RUNNING)
+- `B9051021` Tannery Lodge 1 (postal: 347722, status: FULL)
 - `B9481019` Block 707 Hougang Avenue 2 (postal: 530707, status: RUNNING)
 - `B9481020` SHENG SIONG 5 STADIUM WALK,  LEISURE PARK KALLANG (postal: 397693, status: RUNNING)
 - `SGRVM0514` Sri Annai Minimart Pte Ltd, 15 Tuas View Loop, Singapore 637681 (postal: 637681, status: RUNNING)
-- `SGRVM0520` Asam Tree, 500 Old Choa Chu Kang Rd, Sungei Tengah Lodge (postal: 698924, status: RUNNING)
+- `SGRVM0520` Asam Tree, 500 Old Choa Chu Kang Rd, Sungei Tengah Lodge (postal: 698924, status: FULL)
 - `SGRVM0523` 547 Choa Chu Kang Street 52, Singapore 680547 (postal: 680547, status: RUNNING)
-- `SGRVM0554` 841 Yishun Street 81, Singapore 760841 (postal: 760841, status: RUNNING)
-- `SGRVM0559` Kian Teck Hostel, 32 Kian Teck Ave, Singapore 628922 (postal: 628922, status: ERROR)
+- `SGRVM0539` 410 Choa Chu Kang Ave 3, Singapore 680410 (postal: 680410, status: RUNNING)
+- `SGRVM0542` 276 Choa Chu Kang Ave 2, Singapore 680276 (postal: 680276, status: RUNNING)
+- `SGRVM0543` Madras Biryani Pte Ltd, 14 Enterprise Road, #01-02, Singapore 627698 (postal: 627698, status: FULL)
+- `SGRVM0554` 841 Yishun Street 81, Singapore 760841 (postal: 760841, status: FULL)
+- `SGRVM0559` Kian Teck Hostel, 32 Kian Teck Ave, Singapore 628922 (postal: 628922, status: RUNNING)
 - `SGRVM0561` Prime Supermarket 139 Tengah Garden Ave (postal: 690139, status: RUNNING)
 - `SGRVM0562` TAMAN JURONG MARKET & FOOD CENTRE (2) (postal: 618499, status: RUNNING)
 - `SGRVM0563` Acacia Lodge, 540 Bukit Batok Street 23, Singapore 659553 (postal: 659533, status: RUNNING)
@@ -85,38 +88,44 @@ Added
 - `SGRVM0579` The JTC Summit, 8 Jurong Town Hall Rd, Singapore 609434 (postal: 609434, status: RUNNING)
 
 Removed
-- `20254609243` Blk 808C, Chai Chee Road (postal: 463808, status: RUNNING)
+- `20254508897` Blk 771, Pasir Ris Street 71 (postal: 510771, status: RUNNING)
+- `20254509005` Blk 526A, Pasir Ris Street 51 (postal: 511526, status: RUNNING)
+- `20254509013` Blk 768, Pasir Ris Street 71 (postal: 510768, status: RUNNING)
+- `20254609021` Blk 782, Pasir Ris Street 71 (postal: 510782, status: RUNNING)
 - `20254809590` Blk 36, Cassia Crescent (postal: 390036, status: RUNNING)
 - `20254809789` Blk 42, Cassia Crescent (postal: 390042, status: RUNNING)
 - `20254909825` Blk 52, Cassia Crescent (postal: 390052, status: RUNNING)
 - `20261515332` SCARLETT@PASIR RIS MALL (postal: 519612, status: RUNNING)
 - `B5052360` FairPrice Shaw Plaza (postal: 329783, status: RUNNING)
 - `B5052370` FairPrice Blk 476 Upper Serangoon View (postal: 530476, status: RUNNING)
+- `B5052476` Block 411A Northshore Drive (postal: 821411, status: RUNNING)
+- `B5052547` Block 402 Northshore Drive (postal: 820402, status: RUNNING)
+- `B5052555` Block 435 Northshore Drive (postal: 820435, status: RUNNING)
 - `B5481017` FairPrice Kallang Bahru (postal: 330071, status: RUNNING)
 - `B5481025` Cold Storage UE Square (postal: 239917, status: FULL)
 - `B5481056` FairPrice Chinatown Point (postal: 059413, status: OFFLINE)
-- `B9481047` Masjid Sultan Mosque (postal: 198833, status: MAINTENANCE)
-- `SGRVM0036` 505 Choa Chu Kang Street 51 (postal: 680505, status: RUNNING)
-- `SGRVM0037` 437 Fajar Rd, Block 437 (postal: 670437, status: RUNNING)
+- `B5481162` Block 272 Punggol Walk (postal: 820272, status: RUNNING)
 - `SGRVM0065` 439 Yishun Ave 11, Singapore 760439 (postal: 760439, status: RUNNING)
 - `SGRVM0066` 340 Choa Chu Kang Loop (postal: 680340, status: RUNNING)
 - `SGRVM0067` 464 Jurong West Street 41 (postal: 640464, status: RUNNING)
 - `SGRVM0068` 413 Saujana Rd (postal: 670413, status: RUNNING)
 - `SGRVM0110` FairPrice Sembawang Shopping Centre (postal: 758459, status: RUNNING)
-- `SGRVM0111` FairPrice Blk 849 Yishun Ring Road (postal: 760849, status: RUNNING)
-- `SGRVM0120` Cold Storage Hill View (postal: 667979, status: RUNNING)
-- `SGRVM0122` 950 Jurong West Street 91 (postal: 640950, status: RUNNING)
-- `SGRVM0123` FairPrice Northpoint City (postal: 768019, status: RUNNING)
-- `SGRVM0124` BISMILLAH MINIMART 32 MANDAI (postal: 729939, status: RUNNING)
-- `SGRVM0125` FairPrice 498 Jurong West St 41 (postal: 640498, status: FULL)
+- `SGRVM0133` 771 Yishun Ave 3 (postal: 760771, status: FULL)
+- `SGRVM0142` 365 Yishun Ring Rd (postal: 760365, status: RUNNING)
+- `SGRVM0143` Giant Bukit Batok Street 31 (postal: 650376, status: RUNNING)
+- `SGRVM0144` Giant Kranji MRT (postal: 738702, status: RUNNING)
+- `SGRVM0145` SHENG SIONG BLK 471B YISHUN STREET 42 (postal: 762471, status: RUNNING)
+- `SGRVM0147` FairPrice Le Quest (postal: 657991, status: RUNNING)
 - `SGRVM0158` 477 Sembawang Drive (postal: 750477, status: MAINTENANCE)
-- `SGRVM0243` 120 Yishun Ring Rd (postal: 760120, status: FULL)
-- `SGRVM0244` 708 Woodlands Drive 70 (postal: 730708, status: RUNNING)
-- `SGRVM0245` 604 Yishun Street 61 (postal: 760604, status: FULL)
-- `SGRVM0246` 334 Sembawang Close (postal: 750334, status: FULL)
+- `SGRVM0200` FairPrice Sun Plaza (postal: 757713, status: RUNNING)
+- `SGRVM0205` 106A Canberra Street (postal: 751106, status: RUNNING)
+- `SGRVM0206` 589 Woodlands Drive 16 (postal: 730589, status: RUNNING)
+- `SGRVM0212` 931 Jurong West Street 92 (postal: 640931, status: FULL)
+- `SGRVM0228` 736 Yishun Street 72 (postal: 760736, status: RUNNING)
+- `SGRVM0229` 140 Corporation Drive (postal: 610140, status: RUNNING)
+- `SGRVM0255` 653A Jurong West Street 61 (postal: 641653, status: FULL)
+- `SGRVM0264` 657 Choa Chu Kang Cres (postal: 680657, status: RUNNING)
 - `SGRVM0279` 8 Marsiling Drive (postal: 730008, status: FULL)
-- `SGRVM0390` Senja Hawker Centre (postal: 677632, status: RUNNING)
-- `SGRVM0399` Bukit Batok West Hawker Centre (postal: 650469, status: RUNNING)
 - `SGRVM0492` 404 Jurong West Street 42, Singapore 640404 (postal: 640404, status: RUNNING)
 - `SGRVM0494` 433C Bukit Batok West Ave. 8, Singapore 653433 (postal: 653433, status: FULL)
 - `SGRVM0495` 482 Yishun Ave 6, Singapore 762482 (postal: 762482, status: RUNNING)
@@ -124,10 +133,6 @@ Removed
 - `SGRVM0499` Penjuru Recreation Centre, 25th October Event (postal: 608538, status: OFFLINE)
 - `SGRVM0528` JTC Woodlands North Coast, Singapore 737663 (postal: 737663, status: FULL)
 - `SGRVM0529` 224B Tengah Garden Ave, Singapore 692224 (postal: 692224, status: RUNNING)
-- `SGRVM0530` 263 Jurong East St 24, Singapore 600263 (postal: 600263, status: RUNNING)
-- `SGRVM0535` 187C Marsiling Rd, Singapore 733187 (postal: 733187, status: RUNNING)
-- `SGRVM0537` JTC 45 Quality Rd, Singapore 618824 (postal: 618824, status: RUNNING)
-- `SGRVM0538` 510 Bukit Batok St 52, Singapore 650510 (postal: 650510, status: RUNNING)
 - `SGRVM0555` 131 Yishun Street 11, Singapore 760131 (postal: 760131, status: RUNNING)
 
 Changed
@@ -273,12 +278,12 @@ Changed
   - locationName: FairPrice Wisteria Mall -> FairPrice Finest Wisteria Mall
 - `SGRVM0118` FairPrice Finest Causeway Point
   - locationName: FairPrice Causeway Point -> FairPrice Finest Causeway Point
+- `SGRVM0120` CS Fresh 4 Hillview Rise
+  - locationName: Cold Storage Hill View -> CS Fresh 4 Hillview Rise
 - `SGRVM0127` Ajmal Trade Mart -  Kranji Lodge One
   - rvmOpeningHours: Mon - Sun:  05:30 AM - 11:30 PM -> Mon - Sat:  05:30 AM - 11:30 PM, Sun: 09.30 AM - 11.30PM
 - `SGRVM0134` FairPrice Xtra Jurong Point
   - locationName: FairPrice Jurong Point -> FairPrice Xtra Jurong Point
-- `SGRVM0147` FairPrice Finest Block 4 Le Quest
-  - locationName: FairPrice Le Quest -> FairPrice Finest Block 4 Le Quest
 - `SGRVM0156` FairPrice Finest Woodgrove
   - locationName: FairPrice Woodgrove -> FairPrice Finest Woodgrove
 - `SGRVM0168` Nawas Global - Tuas South Dormitory
