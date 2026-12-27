@@ -1,10 +1,10 @@
 # ReturnRight data analysis
 
-_Snapshot: **2026-11-03** · 1,488 locations · `data/latest.json` · as of 26 Dec 2026, 17:32 UTC_
+_Snapshot: **2026-12-27** · 1,488 locations · `data/latest.json` · as of 27 Dec 2026, 17:32 UTC_
 
 ## Summary
 
-The network contains 1,488 locations across 1,423 postal codes. 83.9% are RUNNING. The network has grown by 415 locations (38.8%) since 2026-04-08. The largest postal sectors are S52 (112), S73 (85), S46 (76).
+The network contains 1,488 locations across 1,423 postal codes. 82.8% are RUNNING. The network has grown by 419 locations (39.2%) since 2026-04-08. The largest postal sectors are S52 (112), S73 (85), S46 (76).
 
 ## Current snapshot
 
@@ -34,20 +34,20 @@ config:
 ---
 pie showData
     title "Machines by status — current snapshot (1,488)"
-    "RUNNING": 1249
-    "FULL": 170
-    "OFFLINE": 37
-    "ERROR": 22
+    "RUNNING": 1232
+    "FULL": 168
+    "OFFLINE": 43
+    "ERROR": 35
     "MAINTENANCE": 9
     "CLEANING": 1
 ```
 
 | Status | Count | % |
 | --- | --- | --- |
-| RUNNING | 1,249 | 83.9% |
-| FULL | 170 | 11.4% |
-| OFFLINE | 37 | 2.5% |
-| ERROR | 22 | 1.5% |
+| RUNNING | 1,232 | 82.8% |
+| FULL | 168 | 11.3% |
+| OFFLINE | 43 | 2.9% |
+| ERROR | 35 | 2.4% |
 | MAINTENANCE | 9 | 0.6% |
 | CLEANING | 1 | 0.1% |
 
@@ -218,19 +218,19 @@ All postal sectors, with the Singapore postal district each belongs to:
 | Unknown opening hours | 485 |
 | Unmapped postal sectors | 0 |
 
-## History (210 snapshots · 2026-04-08 → 2026-11-03)
+## History (211 snapshots · 2026-04-08 → 2026-12-27)
 
 | Metric | Value |
 | --- | --- |
 | First snapshot | 1,069 |
-| Current snapshot | 1,484 |
-| Net change | +415 |
-| Growth since first snapshot | 38.8% |
-| Average net change | 1.98 locations per snapshot |
-| Average locations per snapshot | 1,216 |
-| Gross churn | 76.1% |
+| Current snapshot | 1,488 |
+| Net change | +419 |
+| Growth since first snapshot | 39.2% |
+| Average net change | 1.99 locations per snapshot |
+| Average locations per snapshot | 1,217 |
+| Gross churn | 85.5% |
 | Minimum | 1,069 (2026-04-08) |
-| Maximum | 1,484 (2026-11-02) |
+| Maximum | 1,488 (2026-12-27) |
 
 - Best month: **2026-09 (+92)**
 - Largest removal month: **2026-08 (−91 removed)**
@@ -239,9 +239,9 @@ All postal sectors, with the Singapore postal district each belongs to:
 
 | Metric | Total |
 | --- | --- |
-| Added | 612 |
-| Removed | 202 |
-| Changed | 12,846 |
+| Added | 664 |
+| Removed | 250 |
+| Changed | 12,922 |
 | No-change days | 58 |
 
 ### Machines over time
@@ -255,9 +255,9 @@ config:
 ---
 xychart-beta
     title "Snapshot count by month (end of month)"
-    x-axis ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"]
-    y-axis "machines" 0 --> 1707
-    line [1069, 1090, 1152, 1206, 1283, 1375, 1473, 1484]
+    x-axis ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
+    y-axis "machines" 0 --> 1712
+    line [1069, 1090, 1152, 1206, 1283, 1375, 1473, 1484, 1488]
 ```
 
 ### Monthly change
@@ -271,9 +271,9 @@ config:
 ---
 xychart-beta
     title "Net change per month"
-    x-axis ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"]
+    x-axis ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
     y-axis "machines" 0 --> 106
-    bar [0, 20, 62, 43, 75, 92, 77, 1]
+    bar [0, 20, 62, 43, 75, 92, 77, 1, 0]
 ```
 
 | Month | Start → End | Added | Removed | Net |
@@ -286,6 +286,7 @@ xychart-beta
 | 2026-09 | 1,283 → 1,375 | 141 | 49 | +92 |
 | 2026-10 | 1,396 → 1,473 | 102 | 4 | +77 |
 | 2026-11 | 1,483 → 1,484 | 18 | 7 | +1 |
+| 2026-12 | 1,488 → 1,488 | 52 | 48 | 0 |
 
 ### Most active days
 
@@ -297,7 +298,7 @@ xychart-beta
 | 2026-09-14 | 18 | 0 | 1,322 | 1,340 |
 | 2026-09-16 | 1 | 0 | 1,334 | 1,335 |
 
-**Retention:** 98.1% of the first snapshot's machines are still present (1049/1,069).
+**Retention:** 95.1% of the first snapshot's machines are still present (1017/1,069).
 
 ## Methodology
 

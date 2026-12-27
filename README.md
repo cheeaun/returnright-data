@@ -28,6 +28,12 @@ Each day's entry below is collapsed by default — click a date to expand it. Th
 
 <!-- CHANGELOG:START -->
 <details>
+<summary><b>2026-12-28</b> · No changes</summary>
+
+No changes.
+</details>
+
+<details>
 <summary><b>2026-12-27</b> · 1,488 locations · +50 · −46 · ±78</summary>
 
 - Snapshot size: **1488** locations
