@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "source": "data/latest.json",
-  "generatedAt": "2026-12-27T17:32:06.477Z",
-  "featureCount": 1488,
+  "generatedAt": "2026-12-28T17:32:08.471Z",
+  "featureCount": 1494,
   "features": [
     {
       "type": "Feature",
@@ -22,7 +22,7 @@
         "coords_color": "Blue",
         "address": "54 Geylang Bahru, 330054",
         "postalCode": "330054",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -49,7 +49,7 @@
         "coords_color": "Red",
         "address": "715 Jurong West Street 71, 640715",
         "postalCode": "640715",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -130,7 +130,7 @@
         "coords_color": "Red",
         "address": "153 Yung Ho Rd, 610153",
         "postalCode": "610153",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -157,6 +157,33 @@
         "coords_color": "Red",
         "address": "678D Jurong West Street 64, 644678",
         "postalCode": "644678",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.689698,
+          1.341676
+        ]
+      },
+      "properties": {
+        "id": 150,
+        "serialNumber": "SGRVM0212",
+        "locationName": "931 Jurong West Street 92",
+        "latitude": "1.341676",
+        "longitude": "103.689698",
+        "coords_color": "Red",
+        "address": "931 Jurong West Street 92, 640931",
+        "postalCode": "640931",
         "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
@@ -319,7 +346,7 @@
         "coords_color": "Red",
         "address": "735 Jurong West Street 75, 640735",
         "postalCode": "640735",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -348,6 +375,60 @@
         "postalCode": "610359",
         "status": "RUNNING",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are Blk 184 Yung Sheng Rd and Blk 337B Tah Ching Rd. Check their status before heading over.",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.831634,
+          1.428844
+        ]
+      },
+      "properties": {
+        "id": 166,
+        "serialNumber": "SGRVM0228",
+        "locationName": "736 Yishun Street 72",
+        "latitude": "1.428844",
+        "longitude": "103.831634",
+        "coords_color": "Red",
+        "address": "736 Yishun Street 72, 760736",
+        "postalCode": "760736",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.72339,
+          1.32686
+        ]
+      },
+      "properties": {
+        "id": 167,
+        "serialNumber": "SGRVM0229",
+        "locationName": "140 Corporation Drive",
+        "latitude": "1.326860",
+        "longitude": "103.723390",
+        "coords_color": "Red",
+        "address": "140 Corporation Drive, 610140",
+        "postalCode": "610140",
+        "status": "RUNNING",
+        "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
         "rvm_val3": "",
@@ -711,6 +792,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.69671,
+          1.33696
+        ]
+      },
+      "properties": {
+        "id": 193,
+        "serialNumber": "SGRVM0255",
+        "locationName": "653A Jurong West Street 61",
+        "latitude": "1.336960",
+        "longitude": "103.696710",
+        "coords_color": "Red",
+        "address": "653A Jurong West Street 61, 641653",
+        "postalCode": "641653",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.74923,
           1.39447
         ]
@@ -805,6 +913,33 @@
         "coords_color": "Red",
         "address": "528 Jurong West Street 52, 640528",
         "postalCode": "640528",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.749739,
+          1.400462
+        ]
+      },
+      "properties": {
+        "id": 202,
+        "serialNumber": "SGRVM0264",
+        "locationName": "657 Choa Chu Kang Cres",
+        "latitude": "1.400462",
+        "longitude": "103.749739",
+        "coords_color": "Red",
+        "address": "657 Choa Chu Kang Cres, 680657",
+        "postalCode": "680657",
         "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
@@ -1048,7 +1183,34 @@
         "coords_color": "Red",
         "address": "272B Jurong West Street 24, 642272",
         "postalCode": "642272",
-        "status": "CLEANING",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.777211,
+          1.441352
+        ]
+      },
+      "properties": {
+        "id": 216,
+        "serialNumber": "SGRVM0279",
+        "locationName": "8 Marsiling Drive",
+        "latitude": "1.441352",
+        "longitude": "103.777211",
+        "coords_color": "Red",
+        "address": "8 Marsiling Drive, 730008",
+        "postalCode": "730008",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -1237,7 +1399,7 @@
         "coords_color": "Red",
         "address": "134 Marsiling Rd, 730134",
         "postalCode": "730134",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -1372,7 +1534,7 @@
         "coords_color": "Red",
         "address": "668 Choa Chu Kang Cres, 680668",
         "postalCode": "680668",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -1480,7 +1642,7 @@
         "coords_color": "Red",
         "address": "854 Jurong West Street 81, 640854",
         "postalCode": "640854",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -1588,7 +1750,7 @@
         "coords_color": "Red",
         "address": "920 Jurong West Street 92, 640920",
         "postalCode": "640920",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -1723,7 +1885,7 @@
         "coords_color": "Red",
         "address": "618 Choa Chu Kang North 7, 680618",
         "postalCode": "680618",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -1858,7 +2020,7 @@
         "coords_color": "Red",
         "address": "178 Woodlands Street 13, 730178",
         "postalCode": "730178",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -1912,60 +2074,6 @@
         "coords_color": "Red",
         "address": "454 Clementi Ave 3, 120454",
         "postalCode": "120454",
-        "status": "RUNNING",
-        "rvm_remarks": "",
-        "model": "",
-        "rvm_val2": "",
-        "rvm_val3": "",
-        "rvm_val4": "",
-        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.78117,
-          1.43799
-        ]
-      },
-      "properties": {
-        "id": 268,
-        "serialNumber": "SGRVM0331",
-        "locationName": "113 Woodlands Street 13",
-        "latitude": "1.437990",
-        "longitude": "103.781170",
-        "coords_color": "Red",
-        "address": "113 Woodlands Street 13, 730113",
-        "postalCode": "730113",
-        "status": "RUNNING",
-        "rvm_remarks": "",
-        "model": "",
-        "rvm_val2": "",
-        "rvm_val3": "",
-        "rvm_val4": "",
-        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.770353,
-          1.323472
-        ]
-      },
-      "properties": {
-        "id": 269,
-        "serialNumber": "SGRVM0332",
-        "locationName": "113 Clementi Street 13",
-        "latitude": "1.323472",
-        "longitude": "103.770353",
-        "coords_color": "Red",
-        "address": "113 Clementi Street 13, 120113",
-        "postalCode": "120113",
         "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
@@ -2155,7 +2263,7 @@
         "coords_color": "Red",
         "address": "288C Jurong East Street 21, 603288",
         "postalCode": "603288",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -2182,7 +2290,7 @@
         "coords_color": "Red",
         "address": "102 Woodlands Street 13, 730102",
         "postalCode": "730102",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -2344,7 +2452,7 @@
         "coords_color": "Blue",
         "address": "185 Edgefield Plains, 820185",
         "postalCode": "820185",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -2452,7 +2560,7 @@
         "coords_color": "Red",
         "address": "219 Choa Chu Kang Central, 680219",
         "postalCode": "680219",
-        "status": "MAINTENANCE",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -2641,7 +2749,7 @@
         "coords_color": "Red",
         "address": "685C Choa Chu Kang Cres, 683685",
         "postalCode": "683685",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -2695,7 +2803,7 @@
         "coords_color": "Red",
         "address": "406 Fajar Rd, 670406",
         "postalCode": "670406",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -2830,7 +2938,7 @@
         "coords_color": "Red",
         "address": "671 Yishun Avenue 4, 760671",
         "postalCode": "760671",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -3073,7 +3181,7 @@
         "coords_color": "Red",
         "address": "486 Choa Chu Kang Ave 5, 680486",
         "postalCode": "680486",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -3451,7 +3559,7 @@
         "coords_color": "Red",
         "address": "230 Choa Chu Kang Central, 680230",
         "postalCode": "680230",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -3559,7 +3667,7 @@
         "coords_color": "Red",
         "address": "488B Choa Chu Kang Ave 5, 682488",
         "postalCode": "682488",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -3667,7 +3775,7 @@
         "coords_color": "Red",
         "address": "818B Choa Chu Kang Ave 1, 682818",
         "postalCode": "682818",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best option nearby is Blk 808B Choa Chu Kang Ave 1. Check its status before heading over.",
         "model": "",
         "rvm_val2": "",
@@ -3856,6 +3964,87 @@
         "coords_color": "Red",
         "address": "517 Choa Chu Kang Street 51, 680517",
         "postalCode": "680517",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.74549,
+          1.384192
+        ]
+      },
+      "properties": {
+        "id": 436,
+        "serialNumber": "SGRVM0066",
+        "locationName": "340 Choa Chu Kang Loop",
+        "latitude": "1.384192",
+        "longitude": "103.745490",
+        "coords_color": "Red",
+        "address": "340 Choa Chu Kang Loop, 680340",
+        "postalCode": "680340",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.72234,
+          1.35035
+        ]
+      },
+      "properties": {
+        "id": 437,
+        "serialNumber": "SGRVM0067",
+        "locationName": "464 Jurong West Street 41",
+        "latitude": "1.350350",
+        "longitude": "103.722340",
+        "coords_color": "Red",
+        "address": "464 Jurong West Street 41, 640464",
+        "postalCode": "640464",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.768549,
+          1.382334
+        ]
+      },
+      "properties": {
+        "id": 438,
+        "serialNumber": "SGRVM0068",
+        "locationName": "413 Saujana Rd",
+        "latitude": "1.382334",
+        "longitude": "103.768549",
+        "coords_color": "Red",
+        "address": "413 Saujana Rd, 670413",
+        "postalCode": "670413",
         "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
@@ -4113,6 +4302,60 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.910157,
+          1.418507
+        ]
+      },
+      "properties": {
+        "id": 449,
+        "serialNumber": "B5052555",
+        "locationName": "Block 435 Northshore Drive",
+        "latitude": "1.418507",
+        "longitude": "103.910157",
+        "coords_color": "Blue",
+        "address": "435 Northshore Drive, 820435",
+        "postalCode": "820435",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.905768,
+          1.418358
+        ]
+      },
+      "properties": {
+        "id": 450,
+        "serialNumber": "B5052476",
+        "locationName": "Block 411A Northshore Drive",
+        "latitude": "1.418358",
+        "longitude": "103.905768",
+        "coords_color": "Blue",
+        "address": "411A Northshore Drive, 821411",
+        "postalCode": "821411",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.73216,
           1.34705
         ]
@@ -4288,7 +4531,7 @@
         "coords_color": "Red",
         "address": "330 Clementi Ave 2, 120330",
         "postalCode": "120330",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -4531,7 +4774,7 @@
         "coords_color": "Red",
         "address": "15 Teck Whye Ln, 680015",
         "postalCode": "680015",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -4747,7 +4990,7 @@
         "coords_color": "Red",
         "address": "112 Teck Whye Ln, 680112",
         "postalCode": "680112",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -4801,6 +5044,60 @@
         "coords_color": "Red",
         "address": "676C Yishun Ring Rd, 763676",
         "postalCode": "763676",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84519,
+          1.42925
+        ]
+      },
+      "properties": {
+        "id": 512,
+        "serialNumber": "SGRVM0142",
+        "locationName": "365 Yishun Ring Rd",
+        "latitude": "1.429250",
+        "longitude": "103.845190",
+        "coords_color": "Red",
+        "address": "365 Yishun Ring Rd, 760365",
+        "postalCode": "760365",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8326,
+          1.42396
+        ]
+      },
+      "properties": {
+        "id": 514,
+        "serialNumber": "SGRVM0133",
+        "locationName": "771 Yishun Ave 3",
+        "latitude": "1.423960",
+        "longitude": "103.832600",
+        "coords_color": "Red",
+        "address": "771 Yishun Ave 3, 760771",
+        "postalCode": "760771",
         "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
@@ -4936,7 +5233,7 @@
         "coords_color": "Red",
         "address": "641 Yishun Street 61, 760641",
         "postalCode": "760641",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -5017,7 +5314,7 @@
         "coords_color": "Green",
         "address": "Blk 886,Tampines Street 83, 520886",
         "postalCode": "520886",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -5044,7 +5341,7 @@
         "coords_color": "Green",
         "address": "Blk 637, Bedok Reservoir Road, 410637",
         "postalCode": "410637",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -5125,7 +5422,7 @@
         "coords_color": "Green",
         "address": "Blk 911,Tampines Street 91, 520911",
         "postalCode": "520911",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -5476,7 +5773,7 @@
         "coords_color": "Green",
         "address": "Blk 55, Chai Chee Drive, 460055",
         "postalCode": "460055",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -5692,40 +5989,13 @@
         "coords_color": "Green",
         "address": "Blk 9, Eunos Crescent, 400009",
         "postalCode": "400009",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
         "rvm_val3": "",
         "rvm_val4": "",
         "rvmOpeningHours": "Mon - Sun:  24 Hrs"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.882149,
-          1.30917
-        ]
-      },
-      "properties": {
-        "id": 784,
-        "serialNumber": "20254909831",
-        "locationName": "Blk 10, Pine Close",
-        "latitude": "1.309170",
-        "longitude": "103.882149",
-        "coords_color": "Green",
-        "address": "Blk 10, Pine Close, 391010",
-        "postalCode": "391010",
-        "status": "RUNNING",
-        "rvm_remarks": "",
-        "model": "",
-        "rvm_val2": "",
-        "rvm_val3": "",
-        "rvm_val4": "",
-        "rvmOpeningHours": ""
       }
     },
     {
@@ -5854,7 +6124,7 @@
         "coords_color": "Green",
         "address": "Blk 2, Haig Road, 430002",
         "postalCode": "430002",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -6043,7 +6313,7 @@
         "coords_color": "Green",
         "address": "Blk 105, Aljunied Crescent, 380105",
         "postalCode": "380105",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -6246,6 +6516,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.885199,
+          1.309862
+        ]
+      },
+      "properties": {
+        "id": 804,
+        "serialNumber": "20254809590",
+        "locationName": "Blk 36, Cassia Crescent",
+        "latitude": "1.309862",
+        "longitude": "103.885199",
+        "coords_color": "Green",
+        "address": "Blk 36, Cassia Crescent, 390036",
+        "postalCode": "390036",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.91396,
           1.305427
         ]
@@ -6367,7 +6664,7 @@
         "coords_color": "Green",
         "address": "Blk 8, Haig Road, 430008",
         "postalCode": "430008",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -6556,7 +6853,7 @@
         "coords_color": "Green",
         "address": "Blk 35, Chai Chee Avenue, 461035",
         "postalCode": "461035",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -6772,7 +7069,7 @@
         "coords_color": "Green",
         "address": "Blk 701, Pasir Ris Drive 10, 510701",
         "postalCode": "510701",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -6961,7 +7258,7 @@
         "coords_color": "Green",
         "address": "Blk 159,Tampines Street 12, 521159",
         "postalCode": "521159",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -7447,7 +7744,7 @@
         "coords_color": "Green",
         "address": "Blk 298, Tampines Street 22, 520298",
         "postalCode": "520298",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -7582,7 +7879,7 @@
         "coords_color": "Green",
         "address": "Blk 283, Tampines Street 22, 520283",
         "postalCode": "520283",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -7704,6 +8001,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.947319,
+          1.367526
+        ]
+      },
+      "properties": {
+        "id": 859,
+        "serialNumber": "20254509005",
+        "locationName": "Blk 526A, Pasir Ris Street 51",
+        "latitude": "1.367526",
+        "longitude": "103.947319",
+        "coords_color": "Green",
+        "address": "Blk 526A, Pasir Ris Street 51, 511526",
+        "postalCode": "511526",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.958702,
           1.365943
         ]
@@ -7771,7 +8095,7 @@
         "coords_color": "Green",
         "address": "Blk 289, Tampines Street 22, 520289",
         "postalCode": "520289",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -7825,7 +8149,7 @@
         "coords_color": "Green",
         "address": "Blk 165,Tampines Street 12, 521165",
         "postalCode": "521165",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -7967,6 +8291,33 @@
         "rvm_val3": "",
         "rvm_val4": "",
         "rvmOpeningHours": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.938893,
+          1.373377
+        ]
+      },
+      "properties": {
+        "id": 871,
+        "serialNumber": "20254609021",
+        "locationName": "Blk 782, Pasir Ris Street 71",
+        "latitude": "1.373377",
+        "longitude": "103.938893",
+        "coords_color": "Green",
+        "address": "Blk 782, Pasir Ris Street 71, 510782",
+        "postalCode": "510782",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
       }
     },
     {
@@ -8770,6 +9121,33 @@
         "coords_color": "Green",
         "address": "Blk 742 Pasir Ris Street 71, 510742",
         "postalCode": "510742",
+        "status": "OFFLINE",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.936483,
+          1.37561
+        ]
+      },
+      "properties": {
+        "id": 902,
+        "serialNumber": "20254508897",
+        "locationName": "Blk 771, Pasir Ris Street 71",
+        "latitude": "1.375610",
+        "longitude": "103.936483",
+        "coords_color": "Green",
+        "address": "Blk 771, Pasir Ris Street 71, 510771",
+        "postalCode": "510771",
         "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
@@ -8851,7 +9229,7 @@
         "coords_color": "Green",
         "address": "Blk 660,Tampines Street 64, 520660",
         "postalCode": "520660",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -8959,7 +9337,7 @@
         "coords_color": "Green",
         "address": "Blk 603A,Tampines Avenue 9, 521603",
         "postalCode": "521603",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -9081,33 +9459,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.935476,
-          1.346544
-        ]
-      },
-      "properties": {
-        "id": 914,
-        "serialNumber": "20254609113",
-        "locationName": "Blk 899,Tampines Street 81",
-        "latitude": "1.346544",
-        "longitude": "103.935476",
-        "coords_color": "Green",
-        "address": "Blk 899,Tampines Street 81, 520899",
-        "postalCode": "520899",
-        "status": "RUNNING",
-        "rvm_remarks": "",
-        "model": "",
-        "rvm_val2": "",
-        "rvm_val3": "",
-        "rvm_val4": "",
-        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           103.937571,
           1.357618
         ]
@@ -9148,7 +9499,7 @@
         "coords_color": "Green",
         "address": "Blk 806,Tampines Avenue 4, 520806",
         "postalCode": "520806",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -9175,7 +9526,7 @@
         "coords_color": "Green",
         "address": "Blk 926,Tampines Street 91, 520926",
         "postalCode": "520926",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -9418,7 +9769,7 @@
         "coords_color": "Green",
         "address": "Blk 53, Chai Chee Street, 460053",
         "postalCode": "460053",
-        "status": "RUNNING",
+        "status": "MAINTENANCE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -9715,7 +10066,7 @@
         "coords_color": "Green",
         "address": "Blk 384, Tampines Street 32, 520384",
         "postalCode": "520384",
-        "status": "RUNNING",
+        "status": "MAINTENANCE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -9769,33 +10120,6 @@
         "coords_color": "Green",
         "address": "Blk 403, Bedok North Avenue 3, 460403",
         "postalCode": "460403",
-        "status": "RUNNING",
-        "rvm_remarks": "",
-        "model": "",
-        "rvm_val2": "",
-        "rvm_val3": "",
-        "rvm_val4": "",
-        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.925592,
-          1.329039
-        ]
-      },
-      "properties": {
-        "id": 940,
-        "serialNumber": "20254709302",
-        "locationName": "Blk 44, Chai Chee Street",
-        "latitude": "1.329039",
-        "longitude": "103.925592",
-        "coords_color": "Green",
-        "address": "Blk 44, Chai Chee Street, 461044",
-        "postalCode": "461044",
         "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
@@ -10012,7 +10336,7 @@
         "coords_color": "Green",
         "address": "Blk 492G,Tampines Street 45, 527492",
         "postalCode": "527492",
-        "status": "OFFLINE",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -10201,7 +10525,7 @@
         "coords_color": "Green",
         "address": "Blk 233, Simei Street 4, 520233",
         "postalCode": "520233",
-        "status": "MAINTENANCE",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -10363,7 +10687,7 @@
         "coords_color": "Green",
         "address": "Blk 150, Simei Street 1, 520150",
         "postalCode": "520150",
-        "status": "OFFLINE",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -10444,7 +10768,7 @@
         "coords_color": "Green",
         "address": "Blk 842D,Tampines Street 82, 524842",
         "postalCode": "524842",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -10471,7 +10795,7 @@
         "coords_color": "Green",
         "address": "Blk 272, Tampines Street 22, 520272",
         "postalCode": "520272",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -10606,7 +10930,7 @@
         "coords_color": "Green",
         "address": "Blk 52, New Upper Changi Road, 461052",
         "postalCode": "461052",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -10687,7 +11011,7 @@
         "coords_color": "Green",
         "address": "Blk 832,Tampines Street 82, 520832",
         "postalCode": "520832",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -10768,7 +11092,7 @@
         "coords_color": "Green",
         "address": "Blk 109, Aljunied Crescent, 380109",
         "postalCode": "380109",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -10957,7 +11281,7 @@
         "coords_color": "Blue",
         "address": "BLK 88 TANGLIN HALT ROAD  #01-10, 141088",
         "postalCode": "141088",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "Located just outside the supermarket front.",
         "model": "",
         "rvm_val2": "",
@@ -11079,6 +11403,60 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.900248,
+          1.41455
+        ]
+      },
+      "properties": {
+        "id": 1022,
+        "serialNumber": "B5052547",
+        "locationName": "Block 402 Northshore Drive",
+        "latitude": "1.414550",
+        "longitude": "103.900248",
+        "coords_color": "Blue",
+        "address": "402 Northshore drive, 820402",
+        "postalCode": "820402",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.900763,
+          1.40287
+        ]
+      },
+      "properties": {
+        "id": 1023,
+        "serialNumber": "B5481162",
+        "locationName": "Block 272 Punggol Walk",
+        "latitude": "1.402870",
+        "longitude": "103.900763",
+        "coords_color": "Blue",
+        "address": "Block 272 Punggol Walk, 820272",
+        "postalCode": "820272",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.837761,
           1.370236
         ]
@@ -11092,7 +11470,7 @@
         "coords_color": "Blue",
         "address": "109 Ang Mo Kio Ave 4, 560109",
         "postalCode": "560109",
-        "status": "FULL",
+        "status": "ERROR",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -11119,7 +11497,7 @@
         "coords_color": "Blue",
         "address": "610 Ang Mo Kio Ave 4, 560610",
         "postalCode": "560610",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -11227,7 +11605,7 @@
         "coords_color": "Blue",
         "address": "311D Anchorvale Ln, 544311",
         "postalCode": "544311",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -11362,7 +11740,7 @@
         "coords_color": "Blue",
         "address": "Block 452B SENGKANG WEST WAY, 792452",
         "postalCode": "792452",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -11497,7 +11875,7 @@
         "coords_color": "Blue",
         "address": "12 Cantonment Close, 080012",
         "postalCode": "080012",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -11578,7 +11956,7 @@
         "coords_color": "Blue",
         "address": "37 Jalan Rumah Tinggi, 150037",
         "postalCode": "150037",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -11659,7 +12037,7 @@
         "coords_color": "Blue",
         "address": "144 Jalan Bukit Merah, 160144",
         "postalCode": "160144",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -11754,33 +12132,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.773589,
-          1.338297
-        ]
-      },
-      "properties": {
-        "id": 1049,
-        "serialNumber": "B5481151",
-        "locationName": "Block 9 Toh Yi Drive",
-        "latitude": "1.338297",
-        "longitude": "103.773589",
-        "coords_color": "Blue",
-        "address": "9 Toh Yi drive, 590009",
-        "postalCode": "590009",
-        "status": "ERROR",
-        "rvm_remarks": "",
-        "model": "",
-        "rvm_val2": "",
-        "rvm_val3": "",
-        "rvm_val4": "",
-        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           103.8518,
           1.312127
         ]
@@ -11848,7 +12199,7 @@
         "coords_color": "Blue",
         "address": "102 Jln Rajah, 321102",
         "postalCode": "321102",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -11956,7 +12307,7 @@
         "coords_color": "Blue",
         "address": "105 Rivervale Walk, 540105",
         "postalCode": "540105",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -12091,7 +12442,7 @@
         "coords_color": "Blue",
         "address": "291B Compassvale St, 542291",
         "postalCode": "542291",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -12118,7 +12469,7 @@
         "coords_color": "Blue",
         "address": "325C Sengkang E Wy, 543325",
         "postalCode": "543325",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -12199,7 +12550,7 @@
         "coords_color": "Blue",
         "address": "297B Compassvale St, 542297",
         "postalCode": "542297",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -12226,7 +12577,7 @@
         "coords_color": "Blue",
         "address": "188D Rivervale Dr, 544188",
         "postalCode": "544188",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -12307,7 +12658,7 @@
         "coords_color": "Blue",
         "address": "456 Hougang Ave 10, 530456",
         "postalCode": "530456",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -12361,7 +12712,7 @@
         "coords_color": "Blue",
         "address": "406C Fernvale Rd, 793406",
         "postalCode": "793406",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -12415,7 +12766,7 @@
         "coords_color": "Blue",
         "address": "634 Hougang Ave 8, 530634",
         "postalCode": "530634",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -12658,7 +13009,7 @@
         "coords_color": "Blue",
         "address": "BLK 108 MCNAIR ROAD #01-295, 321108",
         "postalCode": "321108",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -12685,7 +13036,7 @@
         "coords_color": "Blue",
         "address": "BLK 52 CHIN SWEE ROAD #01-25, 160052",
         "postalCode": "160052",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -12955,7 +13306,7 @@
         "coords_color": "Blue",
         "address": "BLK 18B CIRCUIT ROAD #01-260, 372018",
         "postalCode": "372018",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": "Located at the void deck near the supermarket.",
         "model": "",
         "rvm_val2": "",
@@ -13468,7 +13819,7 @@
         "coords_color": "Blue",
         "address": "23 Serangoon Central #03-42 Nex Mall, 556083",
         "postalCode": "556083",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are Cold Storage, NEX, #B2-44/45; SCARLETT, NEX, #04-12; Giant, Blk 266 Serangoon Central Drive. Check their status before heading over. Located just after the self-checkout counters, beside Singapore Pools.",
         "model": "",
         "rvm_val2": "",
@@ -13495,7 +13846,7 @@
         "coords_color": "Blue",
         "address": "Block 279 Bishan Street 24 #01-62/64, 570279",
         "postalCode": "570279",
-        "status": "OFFLINE",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -13549,7 +13900,7 @@
         "coords_color": "Blue",
         "address": "Blk 80 Lorong Limau #01-191, 320080",
         "postalCode": "320080",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -13603,7 +13954,7 @@
         "coords_color": "Blue",
         "address": "Blk 76 Circuit Road, #02-13 (MacPherson Blossom) Singapore 370076, 370076",
         "postalCode": "370076",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located after the self-checkout counters, by the entrance, near the lift.",
         "model": "",
         "rvm_val2": "",
@@ -13630,7 +13981,7 @@
         "coords_color": "Blue",
         "address": "Blk 168 Punggol Field Rd Punggol Plaza #03-01/02 (820168), 820168",
         "postalCode": "820168",
-        "status": "OFFLINE",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -13765,7 +14116,7 @@
         "coords_color": "Blue",
         "address": "Block 170B Sengkang East Drive #01-11 542170, 542170",
         "postalCode": "542170",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -13873,7 +14224,7 @@
         "coords_color": "Blue",
         "address": "Blk 192 Toa Payoh Lorong 4 #01-670/672, 310192",
         "postalCode": "310192",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -14224,7 +14575,7 @@
         "coords_color": "Blue",
         "address": "BLK 455 SENGKANG WEST AVE 5 #01-16, 790455",
         "postalCode": "790455",
-        "status": "OFFLINE",
+        "status": "ERROR",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are Block 400C Fernvale Ln and Block 461A Sengkang West Way. Check their status before heading over.",
         "model": "",
         "rvm_val2": "",
@@ -14258,33 +14609,6 @@
         "rvm_val3": "",
         "rvm_val4": "",
         "rvmOpeningHours": "Mon - Sun:  08:00 AM - 10:00 PM"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.8726,
-          1.33608
-        ]
-      },
-      "properties": {
-        "id": 1155,
-        "serialNumber": "B5481100",
-        "locationName": "Block 113B Alkaff Crescent",
-        "latitude": "1.336080",
-        "longitude": "103.872600",
-        "coords_color": "Blue",
-        "address": "113B Alkaff Cres, 342113",
-        "postalCode": "342113",
-        "status": "RUNNING",
-        "rvm_remarks": "",
-        "model": "",
-        "rvm_val2": "",
-        "rvm_val3": "",
-        "rvm_val4": "",
-        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
       }
     },
     {
@@ -14359,7 +14683,7 @@
         "coords_color": "Blue",
         "address": "1 Cove Avenue Sentosa Arrival Plaza #02-07/10, 098537",
         "postalCode": "098537",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -14467,7 +14791,7 @@
         "coords_color": "Blue",
         "address": "180 Kitchener Road #B1-09/10 City Square Mall (208539), 208539",
         "postalCode": "208539",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are Don Don Donki, City Square Mall, #B2-05/18 and MUSTAFA, 145 Syed Alwi Road. Check their status before heading over. Located inside the supermarket, in the middle of the store.",
         "model": "",
         "rvm_val2": "",
@@ -14548,7 +14872,7 @@
         "coords_color": "Blue",
         "address": "113 Whampoa Road, 320113",
         "postalCode": "320113",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -14737,7 +15061,7 @@
         "coords_color": "Blue",
         "address": "181 Orchard Road, Orchard Central, #B2 01-10/30/43 & #B1 15-29/K7/K8, 238896",
         "postalCode": "238896",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are FairPrice Finest The Centrepoint, #B1-09/10 and FairPrice Finest 111 Somerset, #01-01/02, #01-21/30. Check their status before heading over. Located along the main walkway inside the store.",
         "model": "",
         "rvm_val2": "",
@@ -14913,6 +15237,114 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.851048,
+          1.325279
+        ]
+      },
+      "properties": {
+        "id": 1180,
+        "serialNumber": "B5052360",
+        "locationName": "FairPrice Shaw Plaza",
+        "latitude": "1.325279",
+        "longitude": "103.851048",
+        "coords_color": "Blue",
+        "address": "360 Balestier Road Shaw Plaza Level 2 (329783), 329783",
+        "postalCode": "329783",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  08:00 AM - 10:00 PM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9035,
+          1.3771
+        ]
+      },
+      "properties": {
+        "id": 1181,
+        "serialNumber": "B5052370",
+        "locationName": "FairPrice Blk 476 Upper Serangoon View",
+        "latitude": "1.377100",
+        "longitude": "103.903500",
+        "coords_color": "Blue",
+        "address": "Block 476 Upper Serangoon View #02-18 (530476), 530476",
+        "postalCode": "530476",
+        "status": "RUNNING",
+        "rvm_remarks": "Located outside the supermarket, next to the HDB lift.",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  07:00 AM - 11:00 PM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8707,
+          1.321
+        ]
+      },
+      "properties": {
+        "id": 1182,
+        "serialNumber": "B5481017",
+        "locationName": "FairPrice Kallang Bahru",
+        "latitude": "1.321000",
+        "longitude": "103.870700",
+        "coords_color": "Blue",
+        "address": "Blk 71 Kallang Bahru #01-529/#02-531 (330071), 330071",
+        "postalCode": "330071",
+        "status": "FULL",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  07:00 AM - 11:00 PM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.845,
+          1.2854
+        ]
+      },
+      "properties": {
+        "id": 1183,
+        "serialNumber": "B5481056",
+        "locationName": "FairPrice Chinatown Point",
+        "latitude": "1.285400",
+        "longitude": "103.845000",
+        "coords_color": "Blue",
+        "address": "133 New Bridge Road #B1-01 Chinatown Point (059413), 059413",
+        "postalCode": "059413",
+        "status": "OFFLINE",
+        "rvm_remarks": "Located outside the supermarket, close to the cashier and self-checkout.",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  08:00 AM - 11:00 PM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.843,
           1.2759
         ]
@@ -14926,7 +15358,7 @@
         "coords_color": "Blue",
         "address": "Block 1 Tanjong Pagar Plaza #01-01, 082001",
         "postalCode": "082001",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best option nearby is Don Don Donki, 100AM. Check its status before heading over. Located outside the supermarket at the trolley area.",
         "model": "",
         "rvm_val2": "",
@@ -15034,7 +15466,7 @@
         "coords_color": "Blue",
         "address": "Blk 57 Dawson Rd #01-07 Dawson Place, 142057",
         "postalCode": "142057",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located inside the supermarket next to Singapore Pools.",
         "model": "",
         "rvm_val2": "",
@@ -15115,7 +15547,7 @@
         "coords_color": "Blue",
         "address": "Block 5 Upper Boon Keng Road #01-05, 380005",
         "postalCode": "380005",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located outside the supermarket in the outdoor display area, next to the drinks.",
         "model": "",
         "rvm_val2": "",
@@ -15250,7 +15682,7 @@
         "coords_color": "Blue",
         "address": "Blk 8 Telok Blangah Crescent # 01-171, 090008",
         "postalCode": "090008",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located inside the supermarket along the aisle with the drinks fridges.",
         "model": "",
         "rvm_val2": "",
@@ -15358,7 +15790,7 @@
         "coords_color": "Blue",
         "address": "23 Serangoon Central #B2-44/45 NEX, 556083",
         "postalCode": "556083",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located inside the supermarket at the far end of the store, next to the chillers.",
         "model": "",
         "rvm_val2": "",
@@ -15547,7 +15979,7 @@
         "coords_color": "Blue",
         "address": "118 Rivervale Drive #01-08 Rivervale Plaza, 540118",
         "postalCode": "540118",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are Block 117B Rivervale Drive and Block 116B Rivervale Drive. Check their status before heading over.",
         "model": "",
         "rvm_val2": "",
@@ -15601,7 +16033,7 @@
         "coords_color": "Blue",
         "address": "Bock 29A Ghim Moh Link #01-01, 271029",
         "postalCode": "271029",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": "Located inside the supermarket, along the aisle by the entrance.",
         "model": "",
         "rvm_val2": "",
@@ -15628,7 +16060,7 @@
         "coords_color": "Blue",
         "address": "Block 277C Compassvale Link #01-13, 543277",
         "postalCode": "543277",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are SHENG SIONG Blk 266, #01-02 and FairPrice Finest Sengkang Grand, #B1-14. Check their status before heading over. Located outside the supermarket in the outdoor display area, just after the checkout counters.",
         "model": "",
         "rvm_val2": "",
@@ -15925,7 +16357,7 @@
         "coords_color": "Blue",
         "address": "9 Selegie Road, 180009",
         "postalCode": "180009",
-        "status": "OFFLINE",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -15952,7 +16384,7 @@
         "coords_color": "Blue",
         "address": "125 Aljunied Road, 380125",
         "postalCode": "380125",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -15979,7 +16411,7 @@
         "coords_color": "Blue",
         "address": "46 Circuit Road, 370046",
         "postalCode": "370046",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -16195,7 +16627,7 @@
         "coords_color": "Blue",
         "address": "832 Hougang Central, 530832",
         "postalCode": "530832",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -16222,7 +16654,7 @@
         "coords_color": "Blue",
         "address": "236 Hougang Avenue 1, 530236",
         "postalCode": "530236",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -16249,7 +16681,7 @@
         "coords_color": "Blue",
         "address": "313 Shunfu Road, 570313",
         "postalCode": "570313",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -16384,7 +16816,7 @@
         "coords_color": "Blue",
         "address": "318 Serangoon Avenue 2, 550318",
         "postalCode": "550318",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -16438,7 +16870,7 @@
         "coords_color": "Blue",
         "address": "195D Punggol Road, 824195",
         "postalCode": "824195",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -16465,7 +16897,7 @@
         "coords_color": "Blue",
         "address": "22 Dempsey Road, 249679",
         "postalCode": "249679",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -16492,7 +16924,7 @@
         "coords_color": "Blue",
         "address": "174B Hougang Avenue 1, 532174",
         "postalCode": "532174",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -16546,7 +16978,7 @@
         "coords_color": "Blue",
         "address": "111 Somerset Road #01-01/02, #01-21 To 30, 111 Somerset (238164), 238164",
         "postalCode": "238164",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located inside the supermarket near the bottled water. Ask staff if you cannot find it.",
         "model": "",
         "rvm_val2": "",
@@ -16708,7 +17140,7 @@
         "coords_color": "Blue",
         "address": "Block 108 Depot Road #01-01 Depot Heights Shopping Centre (100108), 100108",
         "postalCode": "100108",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "Located just outside the supermarket exit, next to the cashiers and checkout.",
         "model": "",
         "rvm_val2": "",
@@ -16816,7 +17248,7 @@
         "coords_color": "Blue",
         "address": "232 Lorong 8 Toa Payoh, 310232",
         "postalCode": "310232",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -16924,7 +17356,7 @@
         "coords_color": "Blue",
         "address": "112 Bishan Street 12, 570112",
         "postalCode": "570112",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -17005,7 +17437,7 @@
         "coords_color": "Blue",
         "address": "524 Hougang Avenue 6, 530524",
         "postalCode": "530524",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -17032,7 +17464,7 @@
         "coords_color": "Blue",
         "address": "38B Bendemeer Road, 332038",
         "postalCode": "332038",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -17113,7 +17545,7 @@
         "coords_color": "Blue",
         "address": "15 Joo Seng Road, 360015",
         "postalCode": "360015",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Near the letter boxes",
         "model": "",
         "rvm_val2": "",
@@ -17140,7 +17572,7 @@
         "coords_color": "Blue",
         "address": "95B Henderson Road, 152095",
         "postalCode": "152095",
-        "status": "FULL",
+        "status": "OFFLINE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -17194,7 +17626,7 @@
         "coords_color": "Blue",
         "address": "160 Lorong 1 Toa Payoh, 310160",
         "postalCode": "310160",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -17356,7 +17788,7 @@
         "coords_color": "Blue",
         "address": "1 Lower Kent Ridge Road #02-16 NUH Medical Centre (119082), 119082",
         "postalCode": "119082",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located inside the supermarket at the back of the store, next to the ATM.",
         "model": "",
         "rvm_val2": "",
@@ -17518,7 +17950,7 @@
         "coords_color": "Blue",
         "address": "316B Punggol Way, 822316",
         "postalCode": "822316",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -17599,7 +18031,7 @@
         "coords_color": "Blue",
         "address": "261 Waterloo Street, 180261",
         "postalCode": "180261",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are Cheng Yan Court - 269 Queen Street; Nanyang Academy of Fine Arts; SCARLETT@BUGIS+. Check their status before heading over.",
         "model": "",
         "rvm_val2": "",
@@ -17842,7 +18274,7 @@
         "coords_color": "Blue",
         "address": "36H Dunearn Road #01 - 44A to #01 - 44D, 309433",
         "postalCode": "309433",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "Located next to the supermarket exit.",
         "model": "",
         "rvm_val2": "",
@@ -17896,7 +18328,7 @@
         "coords_color": "Blue",
         "address": "86 Market Street, 048947",
         "postalCode": "048947",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -17950,7 +18382,7 @@
         "coords_color": "Blue",
         "address": "1 PARK ROAD, #02-70 PEOPLE'S PARK COMPLEX, 059108",
         "postalCode": "059108",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located in front of the main supermarket entrance.",
         "model": "",
         "rvm_val2": "",
@@ -17977,7 +18409,7 @@
         "coords_color": "Blue",
         "address": "Blk 982 Buangkok Crescent #01-01, 530982",
         "postalCode": "530982",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -18166,7 +18598,7 @@
         "coords_color": "Blue",
         "address": "501 Orchard Rd, #01 - 01 ,LANDMARK Orchard, 238880",
         "postalCode": "238880",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": "Located in the food section of the store, next to the canned drinks.",
         "model": "",
         "rvm_val2": "",
@@ -18382,7 +18814,7 @@
         "coords_color": "Blue",
         "address": "23 SERANGOON CENTRAL, #04-12 NEX MALL, 556083",
         "postalCode": "556083",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -18544,7 +18976,7 @@
         "coords_color": "Blue",
         "address": "11 York Hill, 162011",
         "postalCode": "162011",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -18571,7 +19003,7 @@
         "coords_color": "Blue",
         "address": "500 Clemenceau Avenue North, 229495",
         "postalCode": "229495",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -18706,7 +19138,7 @@
         "coords_color": "Blue",
         "address": "290 Orchard Road #B1-20/21/22 Paragon, 238859",
         "postalCode": "238859",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located towards the back of the supermarket, next to the confectionery section and the ice-cream fridges.",
         "model": "",
         "rvm_val2": "",
@@ -18814,7 +19246,7 @@
         "coords_color": "Blue",
         "address": "1 Fifth Ave Guthrie House #01-05, 268802",
         "postalCode": "268802",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -18949,7 +19381,7 @@
         "coords_color": "Blue",
         "address": "861 North Bridge Road, 198783",
         "postalCode": "198783",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -19003,7 +19435,7 @@
         "coords_color": "Blue",
         "address": "3D Upper Boon Keng Road, 384003",
         "postalCode": "384003",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -19084,7 +19516,7 @@
         "coords_color": "Blue",
         "address": "590 Upper Thomson Road, 574419",
         "postalCode": "574419",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -19165,7 +19597,7 @@
         "coords_color": "Green",
         "address": "Blk 659, Jln Tenaga, 410659",
         "postalCode": "410659",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -19192,7 +19624,7 @@
         "coords_color": "Green",
         "address": "Blk 670, Jln Damai, 410670",
         "postalCode": "410670",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -19381,7 +19813,7 @@
         "coords_color": "Green",
         "address": "Blk 628, Bedok Reservoir Road, 470628",
         "postalCode": "470628",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -19435,7 +19867,7 @@
         "coords_color": "Green",
         "address": "Blk 601, Bedok Reservoir Road, 470601",
         "postalCode": "470601",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -19705,7 +20137,7 @@
         "coords_color": "Blue",
         "address": "2 Seletar North Link, #01-38, 797601",
         "postalCode": "797601",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -19786,7 +20218,7 @@
         "coords_color": "Green",
         "address": "Blk 665, Jln Damai, 410665",
         "postalCode": "410665",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -20002,7 +20434,7 @@
         "coords_color": "Green",
         "address": "1 Geylang Serai, Singapore 402001, 402001",
         "postalCode": "402001",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located in the middle of the hawker centre, beside the tray return.",
         "model": "",
         "rvm_val2": "",
@@ -20036,33 +20468,6 @@
         "rvm_val3": "",
         "rvm_val4": "",
         "rvmOpeningHours": "Mon - Sun:  07:00 AM - 12:00 AM"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.8411,
-          1.41835
-        ]
-      },
-      "properties": {
-        "id": 2167,
-        "serialNumber": "SGRVM0099",
-        "locationName": "FairPrice Finest Wisteria Mall",
-        "latitude": "1.418350",
-        "longitude": "103.841100",
-        "coords_color": "Red",
-        "address": "598 Yishun Ring Road, #01-01 Wisteria Mall (768698), 768698",
-        "postalCode": "768698",
-        "status": "RUNNING",
-        "rvm_remarks": "Located at the supermarket entrance, in front of the fruit section.",
-        "model": "",
-        "rvm_val2": "",
-        "rvm_val3": "",
-        "rvm_val4": "",
-        "rvmOpeningHours": "Mon - Sun:  08:00 AM - 11:00 PM"
       }
     },
     {
@@ -20245,7 +20650,7 @@
         "coords_color": "Red",
         "address": "Blk 849 Yishun Ring Rd #01-3703 (760849), 760849",
         "postalCode": "760849",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are GIANT Khatib MRT and Blk 627 Yishun Street 61. Check their status before heading over. Located near the supermarket entrance and exit.",
         "model": "",
         "rvm_val2": "",
@@ -20407,7 +20812,7 @@
         "coords_color": "Red",
         "address": "950 Jurong West Street 91, 640950",
         "postalCode": "640950",
-        "status": "OFFLINE",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -20488,7 +20893,7 @@
         "coords_color": "Green",
         "address": "612/620 Geylang Lorong 38 (389551), 389551",
         "postalCode": "389551",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located outside the supermarket, near the trolley rack.",
         "model": "",
         "rvm_val2": "",
@@ -20542,7 +20947,7 @@
         "coords_color": "Red",
         "address": "570B Woodlands Avenue 1 #01-06, 732570",
         "postalCode": "732570",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -20623,7 +21028,7 @@
         "coords_color": "Red",
         "address": "17 Petir Road, Hillion Mall #B2-67, 678278",
         "postalCode": "678278",
-        "status": "MAINTENANCE",
+        "status": "RUNNING",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are Redman by Phoon Huat; 167 Petir Rd; Don Don Donki (Bukit Panjang Plaza). Check their status before heading over. Located near the supermarket entrance, beside the ATM and the trolley return point.",
         "model": "",
         "rvm_val2": "",
@@ -20866,7 +21271,7 @@
         "coords_color": "Green",
         "address": "110 Lengkong Tiga #01-233,#01-235, S(410110), 410110",
         "postalCode": "410110",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located outside the supermarket near the entrance/exit, along the pathway to the minimart and coffeeshop.",
         "model": "",
         "rvm_val2": "",
@@ -20920,13 +21325,67 @@
         "coords_color": "Red",
         "address": "Block 676 Woodlands Drive 71, Kampung Admiralty B1-02 (730676), 730676",
         "postalCode": "730676",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located inside the supermarket's Annex, separate from the main store, between the meat sections. Ask staff if you cannot find it.",
         "model": "",
         "rvm_val2": "",
         "rvm_val3": "",
         "rvm_val4": "",
         "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7493,
+          1.35865
+        ]
+      },
+      "properties": {
+        "id": 2214,
+        "serialNumber": "SGRVM0143",
+        "locationName": "Giant Bukit Batok Street 31",
+        "latitude": "1.358650",
+        "longitude": "103.749300",
+        "coords_color": "Red",
+        "address": "Blk 376 Bukit Batok St 31 #01-116, 650376",
+        "postalCode": "650376",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.762,
+          1.42524
+        ]
+      },
+      "properties": {
+        "id": 2215,
+        "serialNumber": "SGRVM0144",
+        "locationName": "Giant Kranji MRT",
+        "latitude": "1.425240",
+        "longitude": "103.762000",
+        "coords_color": "Red",
+        "address": "960 Woodlands Road #01-02 Kranji MRT Station, 738702",
+        "postalCode": "738702",
+        "status": "RUNNING",
+        "rvm_remarks": "Located at the back of the supermarket.",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  07:00 AM - 11:00 PM"
       }
     },
     {
@@ -20954,6 +21413,60 @@
         "rvm_val3": "",
         "rvm_val4": "",
         "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8525,
+          1.42625
+        ]
+      },
+      "properties": {
+        "id": 2217,
+        "serialNumber": "SGRVM0145",
+        "locationName": "SHENG SIONG BLK 471B YISHUN STREET 42",
+        "latitude": "1.426250",
+        "longitude": "103.852500",
+        "coords_color": "Red",
+        "address": "BLK 471B YISHUN STREET 42 #01-01, 762471",
+        "postalCode": "762471",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7409,
+          1.35574
+        ]
+      },
+      "properties": {
+        "id": 2219,
+        "serialNumber": "SGRVM0147",
+        "locationName": "FairPrice Finest Block 4 Le Quest",
+        "latitude": "1.355740",
+        "longitude": "103.740900",
+        "coords_color": "Red",
+        "address": "4 Bukit Batok Street 41 #01-91/92 (657991), 657991",
+        "postalCode": "657991",
+        "status": "RUNNING",
+        "rvm_remarks": "Located near the supermarket exit, next to the ATMs.",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  08:00 AM - 11:00 PM"
       }
     },
     {
@@ -21028,7 +21541,7 @@
         "coords_color": "Red",
         "address": "BLK 785E WOODLANDS RISE #01-01, 735785",
         "postalCode": "735785",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located just outside the supermarket main entrance, to the right, beside the drinks fridges.",
         "model": "",
         "rvm_val2": "",
@@ -21109,7 +21622,7 @@
         "coords_color": "Red",
         "address": "Block 345 Jurong East Street 31 #01-29 (600345), 600345",
         "postalCode": "600345",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located beside the walkway outside the supermarket.",
         "model": "",
         "rvm_val2": "",
@@ -21244,7 +21757,7 @@
         "coords_color": "Red",
         "address": "1 Joo Koon Circle Level 3 (629117), 629117",
         "postalCode": "629117",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located inside the supermarket between the product aisles, near the checkout area.",
         "model": "",
         "rvm_val2": "",
@@ -21433,7 +21946,7 @@
         "coords_color": "Red",
         "address": "900 South Woodlands Drive #B1-01, Woodlands Civic Centre (730900), 730900",
         "postalCode": "730900",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are 370 Woodlands Ave 1; 513 Woodlands Drive 14; 354 Woodlands Ave 1. Check their status before heading over. Located just outside the supermarket entrance, beside the escalator and next to the shopping baskets.",
         "model": "",
         "rvm_val2": "",
@@ -21460,7 +21973,7 @@
         "coords_color": "Red",
         "address": "Block 628 Senja Road #01-01 Senja Grand, 670628",
         "postalCode": "670628",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best option nearby is Senja Hawker Centre, 2 Senja Close. Check its status before heading over.",
         "model": "",
         "rvm_val2": "",
@@ -21568,7 +22081,7 @@
         "coords_color": "Red",
         "address": "3155 Commonwealth Avenue West #B1-12/13/14 The Clementi Mall (129588), 129588",
         "postalCode": "129588",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located inside the supermarket along a product aisle, near the freezer products. Ask staff if you cannot find it.",
         "model": "",
         "rvm_val2": "",
@@ -21906,33 +22419,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.8324,
-          1.44883
-        ]
-      },
-      "properties": {
-        "id": 2261,
-        "serialNumber": "SGRVM0191",
-        "locationName": "SHENG SIONG BLK 105 CANBERRA STREET ",
-        "latitude": "1.448830",
-        "longitude": "103.832400",
-        "coords_color": "Red",
-        "address": "BLK 105 CANBERRA STREET #02-05, 750105",
-        "postalCode": "750105",
-        "status": "RUNNING",
-        "rvm_remarks": "Located outside the supermarket, near the exit.",
-        "model": "",
-        "rvm_val2": "",
-        "rvm_val3": "",
-        "rvm_val4": "",
-        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           103.819,
           1.44957
         ]
@@ -22122,6 +22608,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.8197,
+          1.44826
+        ]
+      },
+      "properties": {
+        "id": 2270,
+        "serialNumber": "SGRVM0200",
+        "locationName": "FairPrice Sun Plaza",
+        "latitude": "1.448260",
+        "longitude": "103.819700",
+        "coords_color": "Red",
+        "address": "30 Sembawang Drive #B1-01/02 Sun Plaza (757713), 757713",
+        "postalCode": "757713",
+        "status": "OFFLINE",
+        "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are FairPrice Blk 355 Sembawang Way and Blk 341 Sembawang Close. Check their status before heading over. Located at the supermarket exit, beside the self-checkout counters, near the entrance and service counter.",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  08:00 AM - 11:00 PM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.636144,
           1.270677
         ]
@@ -22135,7 +22648,7 @@
         "coords_color": "Red",
         "address": "6 TUAS SOUTH STREET 15 #01-102, 636906",
         "postalCode": "636906",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -22162,7 +22675,61 @@
         "coords_color": "Red",
         "address": "483 Admiralty Link, 750483",
         "postalCode": "750483",
-        "status": "OFFLINE",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.833124,
+          1.448461
+        ]
+      },
+      "properties": {
+        "id": 2273,
+        "serialNumber": "SGRVM0205",
+        "locationName": "106A Canberra Street",
+        "latitude": "1.448461",
+        "longitude": "103.833124",
+        "coords_color": "Red",
+        "address": "106A Canberra Street, 751106",
+        "postalCode": "751106",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": "Mon - Sun:  24 Hrs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.795523,
+          1.42809
+        ]
+      },
+      "properties": {
+        "id": 2274,
+        "serialNumber": "SGRVM0206",
+        "locationName": "589 Woodlands Drive 16",
+        "latitude": "1.428090",
+        "longitude": "103.795523",
+        "coords_color": "Red",
+        "address": "589 Woodlands Drive 16, 730589",
+        "postalCode": "730589",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -22243,7 +22810,7 @@
         "coords_color": "Red",
         "address": "831 Jurong West Street 81, 640831",
         "postalCode": "640831",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -22270,7 +22837,7 @@
         "coords_color": "Blue",
         "address": "Blk 108 Punggol Field #01-02, 820108",
         "postalCode": "820108",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located inside the supermarket by the drinks section.",
         "model": "",
         "rvm_val2": "",
@@ -22459,7 +23026,7 @@
         "coords_color": "Red",
         "address": "Taman Jurong Shopping Centre Blk 399 Yung Sheng Road #01-35 (610399), 610399",
         "postalCode": "610399",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best option nearby is Blk 184 Yung Sheng Rd. Check its status before heading over. Located just outside the supermarket front.",
         "model": "",
         "rvm_val2": "",
@@ -22675,7 +23242,7 @@
         "coords_color": "Blue",
         "address": "261 PUNGGOL WAY #01-02, PUNGGOL TOPAZ S(820261) MULTI STOREY CAR PARK, 820261",
         "postalCode": "820261",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -22783,7 +23350,7 @@
         "coords_color": "Red",
         "address": "690F Woodlands Drive 75, 736690",
         "postalCode": "736690",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -22810,7 +23377,7 @@
         "coords_color": "Red",
         "address": "862 Woodlands Street 83, 730862",
         "postalCode": "730862",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -22837,7 +23404,7 @@
         "coords_color": "Red",
         "address": "656 Woodlands Ring Rd, 730656",
         "postalCode": "730656",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -22891,7 +23458,7 @@
         "coords_color": "Red",
         "address": "552 Woodlands Drive 44, 730552",
         "postalCode": "730552",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -23026,7 +23593,7 @@
         "coords_color": "Red",
         "address": "Blk 373 Bukit Batok St 31 #01-248, 650373",
         "postalCode": "650373",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located just outside the supermarket entrance, along the walkway.",
         "model": "",
         "rvm_val2": "",
@@ -23188,7 +23755,7 @@
         "coords_color": "Blue",
         "address": "Blk 18 Toa Payoh Lorong 7 #01-232, 310018",
         "postalCode": "310018",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are Block 232 Lorong 8 Toa Payoh and SHENG SIONG BLK 4 TOA PAYOH LORONG 7. Check their status before heading over.",
         "model": "",
         "rvm_val2": "",
@@ -23242,7 +23809,7 @@
         "coords_color": "Blue",
         "address": "Blk 263 Compassvale Street #01-01, 540263",
         "postalCode": "540263",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -23296,7 +23863,7 @@
         "coords_color": "Blue",
         "address": "1 Maju Ave, #01-12, 556679",
         "postalCode": "556679",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located outside the supermarket along the walkway.",
         "model": "",
         "rvm_val2": "",
@@ -24025,7 +24592,7 @@
         "coords_color": "Green",
         "address": "Blk 201B Tampines St 21, #01-1091, 522201",
         "postalCode": "522201",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located outside the supermarket entrance in the outdoor display area, beside the snacks and drinks section, next to the ATM.",
         "model": "",
         "rvm_val2": "",
@@ -24079,7 +24646,7 @@
         "coords_color": "Red",
         "address": "1 Lentor Central #01-01 Lentor Modern, 788887",
         "postalCode": "788887",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located at the supermarket entrance.",
         "model": "",
         "rvm_val2": "",
@@ -24106,7 +24673,7 @@
         "coords_color": "Green",
         "address": "Block 475 Tampines Street 44 #01-145 (520475), 520475",
         "postalCode": "520475",
-        "status": "RUNNING",
+        "status": "MAINTENANCE",
         "rvm_remarks": "Located outside the supermarket by the main door, next to the drinks section and near the ATM.",
         "model": "",
         "rvm_val2": "",
@@ -24160,7 +24727,7 @@
         "coords_color": "Green",
         "address": "9 Tampines St 32 #01-30, 529286",
         "postalCode": "529286",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located in the corner by the supermarket entrance, next to the bakery section and opposite the eggs section.",
         "model": "",
         "rvm_val2": "",
@@ -24241,7 +24808,7 @@
         "coords_color": "Red",
         "address": "BLK 467 BUKIT BATOK WEST AVENUE 9 #01-01, 650467",
         "postalCode": "650467",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -24403,7 +24970,7 @@
         "coords_color": "Red",
         "address": "61 Choa Chu Kang Drive #01-01 Yew Tee MRT Station (689715), 689715",
         "postalCode": "689715",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -24484,7 +25051,7 @@
         "coords_color": "Green",
         "address": "57 NEW UPPER CHANGI ROAD #01-1334,#01-1336,#01-1338, S(461057), 461057",
         "postalCode": "461057",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located just outside the supermarket exit, along the walkway.",
         "model": "",
         "rvm_val2": "",
@@ -24646,7 +25213,7 @@
         "coords_color": "Green",
         "address": "Blk 306 Ubi Ave 1 #01-185, 400306",
         "postalCode": "400306",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are Blk 319 Ubi Avenue 1; Blk 358B Ubi Road 3; Blk 637 Bedok Reservoir Road. Check their status before heading over.",
         "model": "",
         "rvm_val2": "",
@@ -24700,7 +25267,7 @@
         "coords_color": "Green",
         "address": "Blk 37 Eunos Road 2 #01-01, 400037",
         "postalCode": "400037",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located along the walkway near the supermarket entrance/exit, together with three other machines.",
         "model": "",
         "rvm_val2": "",
@@ -24754,7 +25321,7 @@
         "coords_color": "Green",
         "address": "BLK 118 ALJUNIED  AVE 2 #01-100, 380118",
         "postalCode": "380118",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "Located outside the supermarket entrance, beside the ATM.",
         "model": "",
         "rvm_val2": "",
@@ -25213,7 +25780,7 @@
         "coords_color": "Red",
         "address": "Blk 284 Bukit Batok East Ave 3 #01-251, 650284",
         "postalCode": "650284",
-        "status": "MAINTENANCE",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -25240,7 +25807,7 @@
         "coords_color": "Green",
         "address": "1 Pasir Ris Central Sreet 3 #B1-10 Whitesands (518457), 518457",
         "postalCode": "518457",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located near the supermarket entrance, beside the ATMs and flower display.",
         "model": "",
         "rvm_val2": "",
@@ -25267,7 +25834,7 @@
         "coords_color": "Blue",
         "address": "24 SOUTH BUONA VISTA ROAD #01-01, 118157",
         "postalCode": "118157",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located at the front of the supermarket.",
         "model": "",
         "rvm_val2": "",
@@ -25294,7 +25861,7 @@
         "coords_color": "Blue",
         "address": "Blk 166 Bukit Merah Central #01-3531 & 02-3531 (150166), 150166",
         "postalCode": "150166",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located at the checkout area, by the cashiers.",
         "model": "",
         "rvm_val2": "",
@@ -25348,7 +25915,7 @@
         "coords_color": "Green",
         "address": "e! Hub Downtown East 1 Pasir Ris Close #02-127 (519599), 519599",
         "postalCode": "519599",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located near the entrance and self-checkout counters, next to the trolleys.",
         "model": "",
         "rvm_val2": "",
@@ -25537,7 +26104,7 @@
         "coords_color": "Green",
         "address": "Block 633 Tampines North Dr 2 #01-01 Singapore 520633, 520633",
         "postalCode": "520633",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located at the supermarket, in a corner. Ask staff if you cannot find it.",
         "model": "",
         "rvm_val2": "",
@@ -25996,7 +26563,7 @@
         "coords_color": "Green",
         "address": "301 GEYLANG ROAD BCH Building #01-02, 389344",
         "postalCode": "389344",
-        "status": "OFFLINE",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -26104,7 +26671,7 @@
         "coords_color": "Green",
         "address": "65 Airport Boulevard, Basement 2 North Unit B2LS2 #B2-10 Terminal 3 (819663), 819663",
         "postalCode": "819663",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best option nearby is Changi Airport Terminal 2. Check its status before heading over. Located at the side entrance of the supermarket, next to the food court, not at the main entrance.",
         "model": "",
         "rvm_val2": "",
@@ -26158,7 +26725,7 @@
         "coords_color": "Blue",
         "address": "163 Tanglin Rd, #02-136, 247933",
         "postalCode": "247933",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located inside the supermarket at the back of the store.",
         "model": "",
         "rvm_val2": "",
@@ -26320,7 +26887,7 @@
         "coords_color": "Green",
         "address": "BLK 115 BEDOK NORTH ROAD #01-319, 460115",
         "postalCode": "460115",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "Located outside the supermarket along the corridor.",
         "model": "",
         "rvm_val2": "",
@@ -26347,7 +26914,7 @@
         "coords_color": "Red",
         "address": "200 WOODLANDS INDUSTRIAL PARK E7 #01-30, 757177",
         "postalCode": "757177",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located at the front of the supermarket, near the entrance.",
         "model": "",
         "rvm_val2": "",
@@ -26482,7 +27049,7 @@
         "coords_color": "Red",
         "address": "Blk 418 Yishun Ave 11 #01-433, 760418",
         "postalCode": "760418",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -26617,7 +27184,7 @@
         "coords_color": "Green",
         "address": "2 Changi Village Road, Singapore 500002, 500002",
         "postalCode": "500002",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -26752,7 +27319,7 @@
         "coords_color": "Red",
         "address": "Blk 768 Woodlands Ave 6 #01-34 Woodlands Mart, 730768",
         "postalCode": "730768",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "Located inside the supermarket in the back aisle, opposite the entrance and cashiers, next to the drinks and ice fridges.",
         "model": "",
         "rvm_val2": "",
@@ -26833,7 +27400,7 @@
         "coords_color": "Red",
         "address": "No.12 Kranji Road, Kranji Lodge One, 739522",
         "postalCode": "739522",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -26887,7 +27454,7 @@
         "coords_color": "Red",
         "address": "930 Yishun Avenue 2, Northpoint City, #B1-06/07 (North Wing), 769098",
         "postalCode": "769098",
-        "status": "RUNNING",
+        "status": "CLEANING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -27022,7 +27589,7 @@
         "coords_color": "Red",
         "address": "Blk 142 Teck Whye Lane #01-281, 680142",
         "postalCode": "680142",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located a short distance from the supermarket. Ask staff if you cannot find it.",
         "model": "",
         "rvm_val2": "",
@@ -27076,7 +27643,7 @@
         "coords_color": "Red",
         "address": "Blk 768 Woodlands Ave 6 #01-02, 730768",
         "postalCode": "730768",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "Located just outside the supermarket entrance/exit, beside the fruit display.",
         "model": "",
         "rvm_val2": "",
@@ -27279,6 +27846,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.935339,
+          1.375164
+        ]
+      },
+      "properties": {
+        "id": 2576,
+        "serialNumber": "20254509013",
+        "locationName": "Blk 768, Pasir Ris Street 71",
+        "latitude": "1.375164",
+        "longitude": "103.935339",
+        "coords_color": "Green",
+        "address": "Blk 768, Pasir Ris Street 71, 510768",
+        "postalCode": "510768",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.94562,
           1.345461
         ]
@@ -27400,7 +27994,7 @@
         "coords_color": "Green",
         "address": "Blk 65, New Upper Changi Road, 460065",
         "postalCode": "460065",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -27886,7 +28480,7 @@
         "coords_color": "Blue",
         "address": "21 Sengkang W Ave, Fernvale Community Club, 797650",
         "postalCode": "797650",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -28048,7 +28642,7 @@
         "coords_color": "Red",
         "address": "3 Yung Sheng Rd, 618499",
         "postalCode": "618499",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -28183,7 +28777,7 @@
         "coords_color": "Blue",
         "address": "38A Beo Cres, 169982",
         "postalCode": "169982",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -28426,7 +29020,7 @@
         "coords_color": "Blue",
         "address": "209 Hougang Street 21, 530209",
         "postalCode": "530209",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -28453,7 +29047,7 @@
         "coords_color": "Blue",
         "address": "105 Hougang Avenue 1, 530105",
         "postalCode": "530105",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -28507,7 +29101,7 @@
         "coords_color": "Blue",
         "address": "341 Ang Mo Kio Avenue 1, 560341",
         "postalCode": "560341",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -28561,7 +29155,7 @@
         "coords_color": "Blue",
         "address": "628 Ang Mo Kio Avenue 4, 560628",
         "postalCode": "560628",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -28656,33 +29250,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.954448,
-          1.334728
-        ]
-      },
-      "properties": {
-        "id": 2732,
-        "serialNumber": "20254909865",
-        "locationName": "ITE College East",
-        "latitude": "1.334728",
-        "longitude": "103.954448",
-        "coords_color": "Green",
-        "address": "10 Simei Avenue, 486047",
-        "postalCode": "486047",
-        "status": "RUNNING",
-        "rvm_remarks": "",
-        "model": "",
-        "rvm_val2": "",
-        "rvm_val3": "",
-        "rvm_val4": "",
-        "rvmOpeningHours": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           103.898509,
           1.315531
         ]
@@ -28696,7 +29263,7 @@
         "coords_color": "Green",
         "address": "Blk 2 Joo Chiat Road #01-1139 Joo Chiat Complex (420002), 420002",
         "postalCode": "420002",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located just outside the supermarket entrance, beside the drinks vending machine.",
         "model": "",
         "rvm_val2": "",
@@ -28804,7 +29371,7 @@
         "coords_color": "Blue",
         "address": "120 Bukit Merah Lane 1, 150120",
         "postalCode": "150120",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -28939,7 +29506,7 @@
         "coords_color": "Green",
         "address": "Blk 137, Tampines Street 11, 521137",
         "postalCode": "521137",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -29047,7 +29614,7 @@
         "coords_color": "Blue",
         "address": "115 Bukit Merah View, 151115",
         "postalCode": "151115",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -29101,7 +29668,7 @@
         "coords_color": "Blue",
         "address": "665 Buffalo Road Zhujiao Centre, 210665",
         "postalCode": "210665",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are Lasalle College of the Arts and Block 9 Selegie Road. Check their status before heading over.",
         "model": "",
         "rvm_val2": "",
@@ -29128,7 +29695,7 @@
         "coords_color": "Blue",
         "address": "6 Tanjong Pagar Plaza, 081006",
         "postalCode": "081006",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are Don Don Donki, 100AM and Blk 8 Tanjong Pagar Plaza. Check their status before heading over.",
         "model": "",
         "rvm_val2": "",
@@ -29317,7 +29884,7 @@
         "coords_color": "Green",
         "address": "50A Marine Terrace, 441050",
         "postalCode": "441050",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": "Located in the market, next to a black cupboard.",
         "model": "",
         "rvm_val2": "",
@@ -29425,7 +29992,7 @@
         "coords_color": "Blue",
         "address": "320 Shunfu Rd, 570320",
         "postalCode": "570320",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -29668,7 +30235,7 @@
         "coords_color": "Red",
         "address": "37A Teban Gardens Rd, Singapore 601037, 601037",
         "postalCode": "601037",
-        "status": "OFFLINE",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -29749,7 +30316,7 @@
         "coords_color": "Green",
         "address": "630 Bedok Reservoir Rd, 470630",
         "postalCode": "470630",
-        "status": "RUNNING",
+        "status": "MAINTENANCE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -29776,7 +30343,7 @@
         "coords_color": "Blue",
         "address": "252 North Bridge Road, #B1-44E, Raffles City Shopping Centre, 179103",
         "postalCode": "179103",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -30046,7 +30613,7 @@
         "coords_color": "Blue",
         "address": "89 Circuit Road, 370089",
         "postalCode": "370089",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -30073,7 +30640,7 @@
         "coords_color": "Blue",
         "address": "Block 79/79A Circuit Rd, 370079",
         "postalCode": "370079",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -30127,7 +30694,7 @@
         "coords_color": "Blue",
         "address": "225 Ang Mo Kio Ave 1, 560225",
         "postalCode": "560225",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -30154,40 +30721,13 @@
         "coords_color": "Blue",
         "address": "32 New Market Rd, 050032",
         "postalCode": "050032",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
         "rvm_val3": "",
         "rvm_val4": "",
         "rvmOpeningHours": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.85936,
-          1.302145
-        ]
-      },
-      "properties": {
-        "id": 2805,
-        "serialNumber": "B9481047",
-        "locationName": "Masjid Sultan Mosque",
-        "latitude": "1.302145",
-        "longitude": "103.859360",
-        "coords_color": "Blue",
-        "address": "3 Muscat Street, 198833",
-        "postalCode": "198833",
-        "status": "OFFLINE",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
       }
     },
     {
@@ -30424,7 +30964,7 @@
         "coords_color": "Red",
         "address": "1 Tukang Innovation Lane, 619599",
         "postalCode": "619599",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -30694,7 +31234,7 @@
         "coords_color": "Red",
         "address": "138 Yishun Ring Road, 760138",
         "postalCode": "760138",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -30829,7 +31369,7 @@
         "coords_color": "Red",
         "address": "BLK 780 WOODLANDS CRESCENT #01-01 SINGAPORE, 730780",
         "postalCode": "730780",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "Located outside the supermarket near the entrance, along the corridor facing the HDB walkway.",
         "model": "",
         "rvm_val2": "",
@@ -30856,34 +31396,7 @@
         "coords_color": "Red",
         "address": "11A Jalan Tukang, 619267",
         "postalCode": "619267",
-        "status": "RUNNING",
-        "rvm_remarks": "",
-        "model": "",
-        "rvm_val2": "",
-        "rvm_val3": "",
-        "rvm_val4": "",
-        "rvmOpeningHours": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.9354,
-          1.320793
-        ]
-      },
-      "properties": {
-        "id": 2875,
-        "serialNumber": "20261515322",
-        "locationName": "16 Bedok South Rd Hawker Centre",
-        "latitude": "1.320793",
-        "longitude": "103.935400",
-        "coords_color": "Green",
-        "address": "16 Bedok South Rd, 460016",
-        "postalCode": "460016",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -30937,7 +31450,7 @@
         "coords_color": "Blue",
         "address": "49 Sims Place, 380049",
         "postalCode": "380049",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -30991,7 +31504,7 @@
         "coords_color": "Red",
         "address": "BLK 845 YISHUN ST 81 #01-184, 760845",
         "postalCode": "760845",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are GIANT Khatib MRT, 201 Yishun Ave 2, #01-03 and Blk 821 Yishun Street 81. Check their status before heading over. Located outside the supermarket in the outdoor display area.",
         "model": "",
         "rvm_val2": "",
@@ -31045,7 +31558,7 @@
         "coords_color": "Blue",
         "address": "17 Upper Boon Keng Road, 380017",
         "postalCode": "380017",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -31099,7 +31612,7 @@
         "coords_color": "Blue",
         "address": "90 Whampoa Drive, 320090",
         "postalCode": "320090",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -31288,7 +31801,7 @@
         "coords_color": "Blue",
         "address": "531A Upper Cross St, 051531",
         "postalCode": "051531",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -31477,7 +31990,7 @@
         "coords_color": "Blue",
         "address": "Block 19 Jalan Membina, 164019",
         "postalCode": "164019",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -31504,7 +32017,7 @@
         "coords_color": "Blue",
         "address": "Block 118B Jalan Membina, 161118",
         "postalCode": "161118",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -31531,7 +32044,7 @@
         "coords_color": "Blue",
         "address": "Block 102 Bukit Purmei Road, 090102",
         "postalCode": "090102",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -31693,7 +32206,7 @@
         "coords_color": "Blue",
         "address": "Block 94 Dawson Road, 142094",
         "postalCode": "142094",
-        "status": "ERROR",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -31747,7 +32260,7 @@
         "coords_color": "Red",
         "address": "289A Toh Guan Road #01-01, 601289",
         "postalCode": "601289",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": "This machine is popular and can get busy. If there's a queue or the bin is full, your next best options nearby are Blk 288C Jurong East Street 21; Blk 286D Toh Guan Rd; Blk 282A Toh Guan Rd; Blk 267A Toh Guan Rd. Check their status before heading over. Located outside the supermarket in the outdoor display area.",
         "model": "",
         "rvm_val2": "",
@@ -32341,7 +32854,7 @@
         "coords_color": "Blue",
         "address": "Block 668B Edgefield Plains, Waterway Ridges, Singapore 822668, Waterway Ridges, 822668",
         "postalCode": "822668",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -32422,7 +32935,7 @@
         "coords_color": "Blue",
         "address": "Block 677A Punggol Drive, Waterway Brooks, 821677",
         "postalCode": "821677",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -32476,7 +32989,7 @@
         "coords_color": "Blue",
         "address": "Block 624B Punggol Central, 822624",
         "postalCode": "822624",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -32773,7 +33286,7 @@
         "coords_color": "Red",
         "address": "988A Jurong West Street 93, 641988",
         "postalCode": "641988",
-        "status": "FULL",
+        "status": "OFFLINE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -32827,7 +33340,7 @@
         "coords_color": "Red",
         "address": "991B Upper Jurong Rd, 632991",
         "postalCode": "632991",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -33259,7 +33772,7 @@
         "coords_color": "Blue",
         "address": "Block 400C Fernvale Ln, 793400",
         "postalCode": "793400",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -33367,7 +33880,7 @@
         "coords_color": "Blue",
         "address": "Block 413B Fernvale Link, 792413",
         "postalCode": "792413",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -33421,7 +33934,7 @@
         "coords_color": "Green",
         "address": "14 Haig Road, 430014",
         "postalCode": "430014",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -33448,33 +33961,6 @@
         "coords_color": "Green",
         "address": "80 Tanah Merah Coast Road, 498736",
         "postalCode": "498736",
-        "status": "RUNNING",
-        "rvm_remarks": "",
-        "model": "",
-        "rvm_val2": "",
-        "rvm_val3": "",
-        "rvm_val4": "",
-        "rvmOpeningHours": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.851389,
-          1.426831
-        ]
-      },
-      "properties": {
-        "id": 3030,
-        "serialNumber": "SGRVM0379",
-        "locationName": "467C Yishun Ave 6",
-        "latitude": "1.426831",
-        "longitude": "103.851389",
-        "coords_color": "Red",
-        "address": "467C Yishun Ave 6,, 763467",
-        "postalCode": "763467",
         "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
@@ -33624,6 +34110,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.846445,
+          1.422091
+        ]
+      },
+      "properties": {
+        "id": 3036,
+        "serialNumber": "SGRVM0065",
+        "locationName": "439 Yishun Ave 11, Singapore 760439",
+        "latitude": "1.422091",
+        "longitude": "103.846445",
+        "coords_color": "Red",
+        "address": "439 Yishun Ave 11, 760439",
+        "postalCode": "760439",
+        "status": "RUNNING",
+        "rvm_remarks": "",
+        "model": "",
+        "rvm_val2": "",
+        "rvm_val3": "",
+        "rvm_val4": "",
+        "rvmOpeningHours": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.841594,
           1.368933
         ]
@@ -33664,7 +34177,7 @@
         "coords_color": "Blue",
         "address": "203 Ang Mo Kio Ave 3, 560203",
         "postalCode": "560203",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -33867,33 +34380,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.9099,
-          1.338552
-        ]
-      },
-      "properties": {
-        "id": 3046,
-        "serialNumber": "20261515330",
-        "locationName": "Homestay Lodge",
-        "latitude": "1.338552",
-        "longitude": "103.909900",
-        "coords_color": "Green",
-        "address": "39 Kaki Bukit Avenue 3, 415920",
-        "postalCode": "415920",
-        "status": "FULL",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           103.9038,
           1.337368
         ]
@@ -33907,7 +34393,7 @@
         "coords_color": "Green",
         "address": "25 Kaki Bukit Road 3 Singapore, 415815",
         "postalCode": "415815",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -33934,7 +34420,7 @@
         "coords_color": "Green",
         "address": "East Coast Park, Area C1, 449875",
         "postalCode": "449875",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -33961,7 +34447,7 @@
         "coords_color": "Green",
         "address": "1 Kaki Bukit Ave 3, 416087",
         "postalCode": "416087",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -34096,7 +34582,7 @@
         "coords_color": "Red",
         "address": "805 Yishun Ring Rd, 760805",
         "postalCode": "760805",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -34285,7 +34771,7 @@
         "coords_color": "Blue",
         "address": "83 Punggol Central #B2-32 Waterway Point, 828761",
         "postalCode": "828761",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -34366,7 +34852,7 @@
         "coords_color": "Blue",
         "address": "625 Ang Mo Kio Ave 9, 560625",
         "postalCode": "560625",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -34447,7 +34933,7 @@
         "coords_color": "Blue",
         "address": "80 Bencoolen Street, 189655",
         "postalCode": "189655",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -34960,7 +35446,7 @@
         "coords_color": "Red",
         "address": "318 Woodlands Street 31, 730318",
         "postalCode": "730318",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -34987,7 +35473,7 @@
         "coords_color": "Red",
         "address": "513 Woodlands Drive 14, 730513",
         "postalCode": "730513",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -35014,7 +35500,7 @@
         "coords_color": "Red",
         "address": "521 Woodlands Drive 14, 730521",
         "postalCode": "730521",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -35122,7 +35608,7 @@
         "coords_color": "Blue",
         "address": "665 Buffalo Road Zhujiao Centre, 210665",
         "postalCode": "210665",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -35365,7 +35851,7 @@
         "coords_color": "Red",
         "address": "498 Jurong West Street 41, #01-434/436/438 S(640498) #01-434/436/438, 640498",
         "postalCode": "640498",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -35581,7 +36067,7 @@
         "coords_color": "Red",
         "address": "731 Clementi West Street 2, Singapore 120731, 120731",
         "postalCode": "120731",
-        "status": "OFFLINE",
+        "status": "FULL",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -35635,7 +36121,7 @@
         "coords_color": "Red",
         "address": "267A Toh Guan Rd, Singapore 601267, 601267",
         "postalCode": "601267",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -36013,7 +36499,7 @@
         "coords_color": "Red",
         "address": "411 Sembawang Drive, 750411",
         "postalCode": "750411",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -36040,7 +36526,7 @@
         "coords_color": "Red",
         "address": "562C Champions Way, 733562",
         "postalCode": "733562",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -36121,7 +36607,7 @@
         "coords_color": "Blue",
         "address": "Block 231 Compassvale Walk, 540231",
         "postalCode": "540231",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -36202,7 +36688,7 @@
         "coords_color": "Blue",
         "address": "201B Compassvale Dr, 542201",
         "postalCode": "542201",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -36229,7 +36715,7 @@
         "coords_color": "Blue",
         "address": "308C Anchorvale Road, 543308",
         "postalCode": "543308",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -36256,7 +36742,7 @@
         "coords_color": "Blue",
         "address": "313C Anchorvale Road, 543313",
         "postalCode": "543313",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": "",
         "model": "",
         "rvm_val2": "",
@@ -36284,6 +36770,60 @@
         "address": "131A Tengah Garden Ave, 691131",
         "postalCode": "691131",
         "status": "RUNNING",
+        "rvm_remarks": null,
+        "model": null,
+        "rvm_val2": null,
+        "rvm_val3": null,
+        "rvm_val4": null,
+        "rvmOpeningHours": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.730888,
+          1.358042
+        ]
+      },
+      "properties": {
+        "id": 3177,
+        "serialNumber": "SGRVM0529",
+        "locationName": "224B Tengah Garden Ave, Singapore 692224",
+        "latitude": "1.358042",
+        "longitude": "103.730888",
+        "coords_color": "Red",
+        "address": "224B Tengah Garden Ave, 692224",
+        "postalCode": "692224",
+        "status": "RUNNING",
+        "rvm_remarks": null,
+        "model": null,
+        "rvm_val2": null,
+        "rvm_val3": null,
+        "rvm_val4": null,
+        "rvmOpeningHours": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.741536,
+          1.361029
+        ]
+      },
+      "properties": {
+        "id": 3178,
+        "serialNumber": "SGRVM0494",
+        "locationName": "433C Bukit Batok West Ave. 8, Singapore 653433",
+        "latitude": "1.361029",
+        "longitude": "103.741536",
+        "coords_color": "Red",
+        "address": "433C Bukit Batok West Ave. 8, 653433",
+        "postalCode": "653433",
+        "status": "FULL",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -36513,6 +37053,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.722321,
+          1.353928
+        ]
+      },
+      "properties": {
+        "id": 3187,
+        "serialNumber": "SGRVM0492",
+        "locationName": "404 Jurong West Street 42, Singapore 640404",
+        "latitude": "1.353928",
+        "longitude": "103.722321",
+        "coords_color": "Red",
+        "address": "404 Jurong West Street 42, Singapore 640404, 640404",
+        "postalCode": "640404",
+        "status": "RUNNING",
+        "rvm_remarks": null,
+        "model": null,
+        "rvm_val2": null,
+        "rvm_val3": null,
+        "rvm_val4": null,
+        "rvmOpeningHours": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.63413,
           1.270276
         ]
@@ -36526,7 +37093,7 @@
         "coords_color": "Red",
         "address": "12 TUAS SOUTH STREET 13, #01-20/21, TUAS SOUTH RECREATION CENTRE,, 636937",
         "postalCode": "636937",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -36607,7 +37174,7 @@
         "coords_color": "Red",
         "address": "BLK  361, SEMBAWANG CRESCENT, #01-10, 750361",
         "postalCode": "750361",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -36661,7 +37228,7 @@
         "coords_color": "Red",
         "address": "377B Canberra Drive, 762377",
         "postalCode": "762377",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -36742,7 +37309,7 @@
         "coords_color": "Red",
         "address": "Westlite Juniper, 23 Mandai Estate, Singapore 729937, 729937",
         "postalCode": "729937",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -36904,7 +37471,7 @@
         "coords_color": "Blue",
         "address": "3 Lor 7 Toa Payoh, 310003",
         "postalCode": "310003",
-        "status": "RUNNING",
+        "status": "MAINTENANCE",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -37120,33 +37687,6 @@
         "coords_color": "Blue",
         "address": "121C Sengkang East Way, 543121",
         "postalCode": "543121",
-        "status": "FULL",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.8591,
-          1.283972
-        ]
-      },
-      "properties": {
-        "id": 3242,
-        "serialNumber": "20262515859",
-        "locationName": "Marina Bay Sands B2B Bulk Machine Collection Point",
-        "latitude": "1.283972",
-        "longitude": "103.859100",
-        "coords_color": "Green",
-        "address": "10 Bayfront Ave, 018956",
-        "postalCode": "018956",
         "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
@@ -37255,7 +37795,7 @@
         "coords_color": "Red",
         "address": "6B Tuas South Street 15, Singapore 638909, 638909",
         "postalCode": "638909",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -37282,7 +37822,7 @@
         "coords_color": "Red",
         "address": "18 Tuas Ave 7, Singapore 639272, 639272",
         "postalCode": "639272",
-        "status": "OFFLINE",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -37377,6 +37917,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.831605,
+          1.433137
+        ]
+      },
+      "properties": {
+        "id": 3251,
+        "serialNumber": "SGRVM0555",
+        "locationName": "131 Yishun Street 11, Singapore 760131",
+        "latitude": "1.433137",
+        "longitude": "103.831605",
+        "coords_color": "Red",
+        "address": "131 Yishun Street 11, Singapore 760131, 760131",
+        "postalCode": "760131",
+        "status": "RUNNING",
+        "rvm_remarks": null,
+        "model": null,
+        "rvm_val2": null,
+        "rvm_val3": null,
+        "rvm_val4": null,
+        "rvmOpeningHours": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.84198,
           1.428681
         ]
@@ -37390,6 +37957,33 @@
         "coords_color": "Red",
         "address": "324 Yishun Central, Singapore 760324, 760324",
         "postalCode": "760324",
+        "status": "FULL",
+        "rvm_remarks": null,
+        "model": null,
+        "rvm_val2": null,
+        "rvm_val3": null,
+        "rvm_val4": null,
+        "rvmOpeningHours": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.850123,
+          1.431014
+        ]
+      },
+      "properties": {
+        "id": 3253,
+        "serialNumber": "SGRVM0495",
+        "locationName": "482 Yishun Ave 6, Singapore 762482",
+        "latitude": "1.431014",
+        "longitude": "103.850123",
+        "coords_color": "Red",
+        "address": "482 Yishun Ave 6, Singapore 762482, 762482",
+        "postalCode": "762482",
         "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
@@ -37417,7 +38011,7 @@
         "coords_color": "Blue",
         "address": "203E Compassvale Road, 545203",
         "postalCode": "545203",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -37444,7 +38038,7 @@
         "coords_color": "Blue",
         "address": "228C Compassvale Walk, 543228",
         "postalCode": "543228",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -37714,7 +38308,7 @@
         "coords_color": "Blue",
         "address": "Block 139 Serangoon North Ave 2, 550139",
         "postalCode": "550139",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -37742,6 +38336,33 @@
         "address": "1 Ang Mo Kio Street 65, 569063",
         "postalCode": "569063",
         "status": "OFFLINE",
+        "rvm_remarks": null,
+        "model": null,
+        "rvm_val2": null,
+        "rvm_val3": null,
+        "rvm_val4": null,
+        "rvmOpeningHours": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.791715,
+          1.446737
+        ]
+      },
+      "properties": {
+        "id": 3267,
+        "serialNumber": "SGRVM0528",
+        "locationName": "JTC Woodlands North Coast, Singapore 737663",
+        "latitude": "1.446737",
+        "longitude": "103.791715",
+        "coords_color": "Red",
+        "address": "1 North Coast Ave, JTC Woodlands North Coast, Singapore 737663, 737663",
+        "postalCode": "737663",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -37957,7 +38578,7 @@
         "coords_color": "Blue",
         "address": "Block 154 Lor 2 Toa Payoh, 310154",
         "postalCode": "310154",
-        "status": "ERROR",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -38065,7 +38686,7 @@
         "coords_color": "Red",
         "address": "322B Tengah Drive, Singapore 692322, 692322",
         "postalCode": "692322",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -38254,7 +38875,7 @@
         "coords_color": "Blue",
         "address": "60 Geylang Bahru, 330060",
         "postalCode": "330060",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -38335,7 +38956,7 @@
         "coords_color": "Blue",
         "address": "30 Jalan Bahagia, 320030",
         "postalCode": "320030",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -38362,7 +38983,7 @@
         "coords_color": "Blue",
         "address": "Block 18 Jln Tenteram, 321018",
         "postalCode": "321018",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -38592,114 +39213,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.895881,
-          1.383515
-        ]
-      },
-      "properties": {
-        "id": 3333,
-        "serialNumber": "B5D61103",
-        "locationName": "Block 269B Compassvale Link",
-        "latitude": "1.383515",
-        "longitude": "103.895881",
-        "coords_color": "Blue",
-        "address": "269B Compassvale Link, 542269",
-        "postalCode": "542269",
-        "status": "RUNNING",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.89463,
-          1.385043
-        ]
-      },
-      "properties": {
-        "id": 3334,
-        "serialNumber": "B5D61118",
-        "locationName": "Block 271C Sengkang Central",
-        "latitude": "1.385043",
-        "longitude": "103.894630",
-        "coords_color": "Blue",
-        "address": "271C Sengkang Central, 543271",
-        "postalCode": "543271",
-        "status": "ERROR",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.891962,
-          1.38949
-        ]
-      },
-      "properties": {
-        "id": 3335,
-        "serialNumber": "B5D61116",
-        "locationName": "Block 301A Anchorvale Drive",
-        "latitude": "1.389490",
-        "longitude": "103.891962",
-        "coords_color": "Blue",
-        "address": "301A Anchorvale Drive, 541301",
-        "postalCode": "541301",
-        "status": "RUNNING",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.891766,
-          1.395315
-        ]
-      },
-      "properties": {
-        "id": 3336,
-        "serialNumber": "B5D61107",
-        "locationName": "Block 332C Anchorvale Link",
-        "latitude": "1.395315",
-        "longitude": "103.891766",
-        "coords_color": "Blue",
-        "address": "332C Anchorvale Link, 543332",
-        "postalCode": "543332",
-        "status": "FULL",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           103.834469,
           1.427614
         ]
@@ -38713,7 +39226,7 @@
         "coords_color": "Red",
         "address": "751 Yishun Street 72, 760751",
         "postalCode": "760751",
-        "status": "RUNNING",
+        "status": "OFFLINE",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -38740,7 +39253,7 @@
         "coords_color": "Red",
         "address": "20 Senoko Drive, #01-01, 758207",
         "postalCode": "758207",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -38767,60 +39280,6 @@
         "coords_color": "Blue",
         "address": "145 Bishan St 11, 570145",
         "postalCode": "570145",
-        "status": "FULL",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.910246,
-          1.414775
-        ]
-      },
-      "properties": {
-        "id": 3340,
-        "serialNumber": "B5D61128",
-        "locationName": "Punggol Digital District, Punggol Coast Mall",
-        "latitude": "1.414775",
-        "longitude": "103.910246",
-        "coords_color": "Blue",
-        "address": "88 Punggol Way, 829913",
-        "postalCode": "829913",
-        "status": "FULL",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.863854,
-          1.42055
-        ]
-      },
-      "properties": {
-        "id": 3341,
-        "serialNumber": "B5D61101",
-        "locationName": "JTC AVIATION TWO @ SELETAR AEROSPACE PARK",
-        "latitude": "1.420550",
-        "longitude": "103.863854",
-        "coords_color": "Blue",
-        "address": "690 W Camp Rd, 797523",
-        "postalCode": "797523",
         "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
@@ -38929,7 +39388,7 @@
         "coords_color": "Red",
         "address": "14 Tuas Ave 1, 639499",
         "postalCode": "639499",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -38956,7 +39415,7 @@
         "coords_color": "Red",
         "address": "71 Pioneer Rd, 639591",
         "postalCode": "639591",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -38983,7 +39442,7 @@
         "coords_color": "Red",
         "address": "128 Tuas South Ave 3, 637370",
         "postalCode": "637370",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -39009,33 +39468,6 @@
         "longitude": "103.841156",
         "coords_color": "Blue",
         "address": "Block 1B Cantonment Road, Level 3, 085201",
-        "postalCode": "085201",
-        "status": "RUNNING",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.841054,
-          1.275572
-        ]
-      },
-      "properties": {
-        "id": 3352,
-        "serialNumber": "B5D61102",
-        "locationName": "The Pinnacle@Duxton Block 1G",
-        "latitude": "1.275572",
-        "longitude": "103.841054",
-        "coords_color": "Blue",
-        "address": "1G Cantonment Road, Level 1, 085201",
         "postalCode": "085201",
         "status": "RUNNING",
         "rvm_remarks": null,
@@ -39240,6 +39672,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.635063,
+          1.270051
+        ]
+      },
+      "properties": {
+        "id": 3394,
+        "serialNumber": "SGRVM0557",
+        "locationName": "Popular Supermarket Tuas South Recreation Centre",
+        "latitude": "1.270051",
+        "longitude": "103.635063",
+        "coords_color": "Red",
+        "address": "12 TUAS SOUTH STREET 13,, 13, #01-18, TUAS SOUTH RECREATION CENTRE,, 636937",
+        "postalCode": "636937",
+        "status": "RUNNING",
+        "rvm_remarks": null,
+        "model": null,
+        "rvm_val2": null,
+        "rvm_val3": null,
+        "rvm_val4": null,
+        "rvmOpeningHours": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.742486,
           1.393152
         ]
@@ -39307,7 +39766,34 @@
         "coords_color": "Red",
         "address": "15 Tuas View Loop, 637681",
         "postalCode": "637681",
-        "status": "FULL",
+        "status": "RUNNING",
+        "rvm_remarks": null,
+        "model": null,
+        "rvm_val2": null,
+        "rvm_val3": null,
+        "rvm_val4": null,
+        "rvmOpeningHours": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.74189,
+          1.392723
+        ]
+      },
+      "properties": {
+        "id": 3398,
+        "serialNumber": "SGRVM0556",
+        "locationName": "530 Choa Chu Kang Street 51, Singapore 680530",
+        "latitude": "1.392723",
+        "longitude": "103.741890",
+        "coords_color": "Red",
+        "address": "530 Choa Chu Kang Street 51, 680530",
+        "postalCode": "680530",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -39334,7 +39820,7 @@
         "coords_color": "Red",
         "address": "841 Yishun Street 81, 760841",
         "postalCode": "760841",
-        "status": "RUNNING",
+        "status": "FULL",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -39389,6 +39875,33 @@
         "address": "NO.3 TUAS SOUTH STREET 12, #01-16 TUAS SOUTH DORMITORY, 636947",
         "postalCode": "636947",
         "status": "OFFLINE",
+        "rvm_remarks": null,
+        "model": null,
+        "rvm_val2": null,
+        "rvm_val3": null,
+        "rvm_val4": null,
+        "rvmOpeningHours": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.814546,
+          1.462117
+        ]
+      },
+      "properties": {
+        "id": 3410,
+        "serialNumber": "SGRVM0496",
+        "locationName": "8B Admiralty Street, #01-08, Singapore759969",
+        "latitude": "1.462117",
+        "longitude": "103.814546",
+        "coords_color": "Red",
+        "address": "8B Admiralty Street, #01-08, 759969",
+        "postalCode": "759969",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -39550,7 +40063,7 @@
         "coords_color": "Green",
         "address": "10 Airport Boulevard, Level 2M Transit (Outside the International Food Hall), 819665",
         "postalCode": "819665",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -39645,114 +40158,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.694093,
-          1.333259
-        ]
-      },
-      "properties": {
-        "id": 3427,
-        "serialNumber": "SGRVM0559",
-        "locationName": "Kian Teck Hostel, 32 Kian Teck Ave, Singapore 628922",
-        "latitude": "1.333259",
-        "longitude": "103.694093",
-        "coords_color": "Red",
-        "address": "32 Kian Teck Ave, 628922",
-        "postalCode": "628922",
-        "status": "RUNNING",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.741584,
-          1.331184
-        ]
-      },
-      "properties": {
-        "id": 3428,
-        "serialNumber": "SGRVM0579",
-        "locationName": "The JTC Summit, 8 Jurong Town Hall Rd, Singapore 609434",
-        "latitude": "1.331184",
-        "longitude": "103.741584",
-        "coords_color": "Red",
-        "address": "8 Jurong Town Hall Rd, 609434",
-        "postalCode": "609434",
-        "status": "RUNNING",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.810984,
-          1.450695
-        ]
-      },
-      "properties": {
-        "id": 3429,
-        "serialNumber": "SGRVM0578",
-        "locationName": "JTC, 20 Woodlands Link, Singapore 738733",
-        "latitude": "1.450695",
-        "longitude": "103.810984",
-        "coords_color": "Red",
-        "address": "20 Woodlands Link, 738733",
-        "postalCode": "738733",
-        "status": "FULL",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.751369,
-          1.336906
-        ]
-      },
-      "properties": {
-        "id": 3430,
-        "serialNumber": "SGRVM0565",
-        "locationName": "Golden Hung Ho Food Court, 7 Toh Guan Road East, #01-09/10/11, Singapore 608599",
-        "latitude": "1.336906",
-        "longitude": "103.751369",
-        "coords_color": "Red",
-        "address": "7 Toh Guan Road East, #01-09/10/11, 608599",
-        "postalCode": "608599",
-        "status": "FULL",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           103.8966,
           1.33618
         ]
@@ -39820,7 +40225,7 @@
         "coords_color": "Blue",
         "address": "National Development Building Annex B Telok Ayer Street, OR 7 Maxwell Road, 069111",
         "postalCode": "069111",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -39847,7 +40252,7 @@
         "coords_color": "Blue",
         "address": "505 Beach Road, 199583",
         "postalCode": "199583",
-        "status": "FULL",
+        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -39875,114 +40280,6 @@
         "address": "861 North Bridge Road, 198783",
         "postalCode": "198783",
         "status": "FULL",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.72187,
-          1.334976
-        ]
-      },
-      "properties": {
-        "id": 3437,
-        "serialNumber": "SGRVM0562",
-        "locationName": "TAMAN JURONG MARKET & FOOD CENTRE (2)",
-        "latitude": "1.334976",
-        "longitude": "103.721870",
-        "coords_color": "Red",
-        "address": "3 Yung Sheng Rd, 618499",
-        "postalCode": "618499",
-        "status": "RUNNING",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.824964,
-          1.461495
-        ]
-      },
-      "properties": {
-        "id": 3438,
-        "serialNumber": "SGRVM0564",
-        "locationName": "Alaunia Lodge, 60 Admiralty Road West, Singapore 759956",
-        "latitude": "1.461495",
-        "longitude": "103.824964",
-        "coords_color": "Red",
-        "address": "60 Admiralty Road West, 759956",
-        "postalCode": "759956",
-        "status": "RUNNING",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.75573,
-          1.339899
-        ]
-      },
-      "properties": {
-        "id": 3439,
-        "serialNumber": "SGRVM0563",
-        "locationName": "Acacia Lodge, 540 Bukit Batok Street 23, Singapore 659553",
-        "latitude": "1.339899",
-        "longitude": "103.755730",
-        "coords_color": "Red",
-        "address": "540 Bukit Batok Street 23, 659533",
-        "postalCode": "659533",
-        "status": "RUNNING",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.730121,
-          1.353724
-        ]
-      },
-      "properties": {
-        "id": 3440,
-        "serialNumber": "SGRVM0561",
-        "locationName": "Prime Supermarket 139 Tengah Garden Ave",
-        "latitude": "1.353724",
-        "longitude": "103.730121",
-        "coords_color": "Red",
-        "address": "139 Tengah Garden Ave, #01-09, 690139",
-        "postalCode": "690139",
-        "status": "RUNNING",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
@@ -40036,142 +40333,7 @@
         "coords_color": "Blue",
         "address": "1 Kim Seng Promenade, 237994, 237994",
         "postalCode": "237994",
-        "status": "RUNNING",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.82719,
-          1.288918
-        ]
-      },
-      "properties": {
-        "id": 3443,
-        "serialNumber": "B5D61119",
-        "locationName": "Beo Crescent Market",
-        "latitude": "1.288918",
-        "longitude": "103.827190",
-        "coords_color": "Blue",
-        "address": "38A Beo Cres, 169982",
-        "postalCode": "169982",
-        "status": "RUNNING",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.832726,
-          1.285132
-        ]
-      },
-      "properties": {
-        "id": 3444,
-        "serialNumber": "B5D61111",
-        "locationName": "Tiong Bahru Market",
-        "latitude": "1.285132",
-        "longitude": "103.832726",
-        "coords_color": "Blue",
-        "address": "30 Seng Poh Road, 168898",
-        "postalCode": "168898",
-        "status": "RUNNING",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.800432,
-          1.306916
-        ]
-      },
-      "properties": {
-        "id": 3445,
-        "serialNumber": "B5D61109",
-        "locationName": "Commonwealth Crescent Market",
-        "latitude": "1.306916",
-        "longitude": "103.800432",
-        "coords_color": "Blue",
-        "address": "31 Commonwealth Cres, 149644",
-        "postalCode": "149644",
-        "status": "RUNNING",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.842957,
-          1.275961
-        ]
-      },
-      "properties": {
-        "id": 3446,
-        "serialNumber": "B5D61121",
-        "locationName": "Tanjong Pagar Plaza (Blk 4)",
-        "latitude": "1.275961",
-        "longitude": "103.842957",
-        "coords_color": "Blue",
-        "address": "4 Tanjong Pagar Plaza, Singapore 082004, 082004",
-        "postalCode": "082004",
-        "status": "OFFLINE",
-        "rvm_remarks": null,
-        "model": null,
-        "rvm_val2": null,
-        "rvm_val3": null,
-        "rvm_val4": null,
-        "rvmOpeningHours": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.818015,
-          1.251344
-        ]
-      },
-      "properties": {
-        "id": 3469,
-        "serialNumber": "B5D61100",
-        "locationName": "Sentosa Beach Station",
-        "latitude": "1.251344",
-        "longitude": "103.818015",
-        "coords_color": "Blue",
-        "address": "50 Beach View Road, Beach View Southern Transport Complex, 098604",
-        "postalCode": "098604",
-        "status": "RUNNING",
+        "status": "ERROR",
         "rvm_remarks": null,
         "model": null,
         "rvm_val2": null,
