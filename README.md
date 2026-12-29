@@ -28,6 +28,67 @@ Each day's entry below is collapsed by default — click a date to expand it. Th
 
 <!-- CHANGELOG:START -->
 <details>
+<summary><b>2026-12-30</b> · 1,492 locations · +23 · −25</summary>
+
+- Snapshot size: **1492** locations
+- Added: **23**
+- Removed: **25**
+- Changed: **0**
+
+Added
+- `20254609113` Blk 899,Tampines Street 81 (postal: 520899, status: RUNNING)
+- `20254909865` ITE College East (postal: 486047, status: RUNNING)
+- `B5D61100` Sentosa Beach Station (postal: 098604, status: RUNNING)
+- `B5D61101` JTC AVIATION TWO @ SELETAR AEROSPACE PARK (postal: 797523, status: RUNNING)
+- `B5D61102` The Pinnacle@Duxton Block 1G (postal: 085201, status: FULL)
+- `B5D61103` Block 269B Compassvale Link (postal: 542269, status: RUNNING)
+- `B5D61104` Singapore General Hospital (postal: 169608, status: offline)
+- `B5D61107` Block 332C Anchorvale Link (postal: 543332, status: RUNNING)
+- `B5D61109` Commonwealth Crescent Market (postal: 149644, status: ERROR)
+- `B5D61111` Tiong Bahru Market (postal: 168898, status: RUNNING)
+- `B5D61116` Block 301A Anchorvale Drive (postal: 541301, status: RUNNING)
+- `B5D61118` Block 271C Sengkang Central (postal: 543271, status: RUNNING)
+- `B5D61119` Beo Crescent Market (postal: 169982, status: FULL)
+- `B5D61121` Tanjong Pagar Plaza (Blk 4) (postal: 082004, status: FULL)
+- `B5D61128` Punggol Digital District, Punggol Coast Mall (postal: 829913, status: RUNNING)
+- `SGRVM0559` Kian Teck Hostel, 32 Kian Teck Ave, Singapore 628922 (postal: 628922, status: RUNNING)
+- `SGRVM0561` Prime Supermarket 139 Tengah Garden Ave (postal: 690139, status: RUNNING)
+- `SGRVM0562` TAMAN JURONG MARKET & FOOD CENTRE (2) (postal: 618499, status: RUNNING)
+- `SGRVM0563` Acacia Lodge, 540 Bukit Batok Street 23, Singapore 659553 (postal: 659533, status: RUNNING)
+- `SGRVM0564` Alaunia Lodge, 60 Admiralty Road West, Singapore 759956 (postal: 759956, status: RUNNING)
+- `SGRVM0565` Golden Hung Ho Food Court, 7 Toh Guan Road East, #01-09/10/11, Singapore 608599 (postal: 608599, status: RUNNING)
+- `SGRVM0578` JTC, 20 Woodlands Link, Singapore 738733 (postal: 738733, status: OFFLINE)
+- `SGRVM0579` The JTC Summit, 8 Jurong Town Hall Rd, Singapore 609434 (postal: 609434, status: RUNNING)
+
+Removed
+- `B5052545` Ci Yuan Hawker Centre (postal: 538776, status: RUNNING)
+- `B5481010` Block 171 Lorong 1 Toa Payoh (postal: 310171, status: RUNNING)
+- `B5D61061` FairPrice Finest 12 Greenwood Ave (postal: 289204, status: RUNNING)
+- `B5D61068` SHENG SIONG ALKAFF CRESCENT (postal: 341115, status: RUNNING)
+- `B5D61105` PSA Pasir Panjang Terminal Building 3 (postal: 117404, status: RUNNING)
+- `SGRVM0066` 340 Choa Chu Kang Loop (postal: 680340, status: RUNNING)
+- `SGRVM0067` 464 Jurong West Street 41 (postal: 640464, status: RUNNING)
+- `SGRVM0068` 413 Saujana Rd (postal: 670413, status: RUNNING)
+- `SGRVM0496` 8B Admiralty Street, #01-08, Singapore759969 (postal: 759969, status: RUNNING)
+- `SGRVM0507` Sadia Supermarket (postal: 636937, status: FULL)
+- `SGRVM0508` Asam Tree, 500 Old Choa Chu Kang Rd, Sungei Tengah Lodge (postal: 698924, status: OFFLINE)
+- `SGRVM0510` 463B Bukit Batok Street 41, Singapore 652463 (postal: 652463, status: RUNNING)
+- `SGRVM0511` 51 Soon Lee Road, Beer Garden (postal: 628088, status: OFFLINE)
+- `SGRVM0512` 131A Tengah Garden Ave, Singapore 691131 (postal: 691131, status: RUNNING)
+- `SGRVM0513` SHENG SIONG BLK 905 WOODLANDS AVE 5 (postal: 730905, status: RUNNING)
+- `SGRVM0514` Sri Annai Minimart Pte Ltd, 15 Tuas View Loop, Singapore 637681 (postal: 637681, status: RUNNING)
+- `SGRVM0516` JTC Space @ Tuas Biomedical Park, 128 Tuas South Ave 3, Singapore 637370 (postal: 637370, status: FULL)
+- `SGRVM0517` Westlite Juniper, 23 Mandai Estate, Singapore 729937 (postal: 729937, status: RUNNING)
+- `SGRVM0518` 512 Bukit Batok Street 52, Singapore 650512 (postal: 650512, status: RUNNING)
+- `SGRVM0519` 119C Plantation Cres, Singapore 693119 (postal: 693119, status: RUNNING)
+- `SGRVM0521` 331 Bukit Batok Street 33, Singapore 650331 (postal: 650331, status: RUNNING)
+- `SGRVM0550` 10A Lorong Bistari Dormitory,  Singapore 688186 (postal: 688186, status: RUNNING)
+- `SGRVM0551` 104C Canberra Street, Singapore 753104 (postal: 753104, status: RUNNING)
+- `SGRVM0552` 322B Tengah Drive, Singapore 692322 (postal: 692322, status: OFFLINE)
+- `SGRVM0553` 324 Yishun Central, Singapore 760324 (postal: 760324, status: FULL)
+</details>
+
+<details>
 <summary><b>2026-12-29</b> · 1,494 locations · +41 · −35</summary>
 
 - Snapshot size: **1494** locations
