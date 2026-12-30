@@ -31,7 +31,7 @@ Daily changes live in [`changelog/`](./changelog/), one file per month:
 
 | Month | Days | File |
 | --- | ---: | --- |
-| 2026-12 | 4 | [2026-12.md](./changelog/2026-12.md) |
+| 2026-12 | 5 | [2026-12.md](./changelog/2026-12.md) |
 | 2026-11 | 3 | [2026-11.md](./changelog/2026-11.md) |
 | 2026-10 | 31 | [2026-10.md](./changelog/2026-10.md) |
 | 2026-09 | 30 | [2026-09.md](./changelog/2026-09.md) |
