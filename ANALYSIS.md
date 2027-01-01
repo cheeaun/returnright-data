@@ -1,21 +1,21 @@
 # ReturnRight data analysis
 
-_Snapshot: **2026-12-31** · 1,493 locations · `data/latest.json` · as of 31 Dec 2026, 17:31 UTC_
+_Snapshot: **2027-01-01** · 1,495 locations · `data/latest.json` · as of 1 Jan 2027, 17:31 UTC_
 
 ## Summary
 
-The network contains 1,493 locations across 1,426 postal codes. 81.3% are RUNNING. The network has grown by 424 locations (39.7%) since 2026-04-08. The largest postal sectors are S52 (111), S73 (87), S46 (74).
+The network contains 1,495 locations across 1,426 postal codes. 81.3% are RUNNING. The network has grown by 424 locations (39.7%) since 2026-04-08. The largest postal sectors are S52 (111), S73 (87), S46 (74).
 
 ## Current snapshot
 
 | Metric | Value |
 | --- | --- |
-| Total locations | 1,493 |
-| Unique serials | 1,493 |
-| Serial records | 1,493 |
+| Total locations | 1,495 |
+| Unique serials | 1,495 |
+| Serial records | 1,495 |
 | Duplicate serial records | 0 |
 | Unique postal codes | 1,426 |
-| Shared postal codes | 58 postcodes host 67 extra machines |
+| Shared postal codes | 60 postcodes host 69 extra machines |
 
 ### Status distribution
 
@@ -33,25 +33,21 @@ config:
     pie8: "#999999"
 ---
 pie showData
-    title "Machines by status — current snapshot (1,493)"
-    "RUNNING": 1214
-    "FULL": 198
-    "ERROR": 38
-    "OFFLINE": 31
-    "MAINTENANCE": 10
-    "CLEANING": 1
-    "UNKNOWN": 1
+    title "Machines by status — current snapshot (1,495)"
+    "RUNNING": 1216
+    "FULL": 197
+    "ERROR": 35
+    "OFFLINE": 33
+    "MAINTENANCE": 14
 ```
 
 | Status | Count | % |
 | --- | --- | --- |
-| RUNNING | 1,214 | 81.3% |
-| FULL | 198 | 13.3% |
-| ERROR | 38 | 2.5% |
-| OFFLINE | 31 | 2.1% |
-| MAINTENANCE | 10 | 0.7% |
-| CLEANING | 1 | 0.1% |
-| UNKNOWN | 1 | 0.1% |
+| RUNNING | 1,216 | 81.3% |
+| FULL | 197 | 13.2% |
+| ERROR | 35 | 2.3% |
+| OFFLINE | 33 | 2.2% |
+| MAINTENANCE | 14 | 0.9% |
 
 _Status values are normalized to uppercase for reporting._
 
@@ -59,9 +55,9 @@ _Status values are normalized to uppercase for reporting._
 
 | Coverage | Machines | % |
 | --- | --- | --- |
-| 24-hour | 778 | 52.1% |
+| 24-hour | 778 | 52.0% |
 | Limited hours | 230 | 15.4% |
-| Unknown | 485 | 32.5% |
+| Unknown | 487 | 32.6% |
 
 ### Hourly availability
 
@@ -75,7 +71,7 @@ config:
     width: 900
 ---
 xychart-beta
-    title "Average machines operating (2-hour buckets) — current snapshot (1,493)"
+    title "Average machines operating (2-hour buckets) — current snapshot (1,495)"
     x-axis ["00:00", "02:00", "04:00", "06:00", "08:00", "10:00", "12:00", "14:00", "16:00", "18:00", "20:00", "22:00"]
     y-axis "machines" 0 --> 1160
     line [778, 778, 780, 826, 964, 1005, 1008, 1008, 1008, 1008, 1006, 960]
@@ -100,10 +96,10 @@ config:
     plotReservedSpacePercent: 40
 ---
 xychart-beta
-    title "Machines by postal district — current snapshot (1,493)"
+    title "Machines by postal district — current snapshot (1,495)"
     x-axis ["D19", "D18", "D23", "D22", "D27", "D16", "D25", "D14", "D20", "D03", "D12", "D05", "D15", "D13", "D10", "D01", "D09", "D24", "D04", "D28", "D17", "D08", "D07", "D02", "D11", "D21", "D06", "D26"]
     y-axis "machines" 0 --> 225
-    bar [195, 176, 146, 145, 111, 102, 91, 69, 68, 54, 50, 46, 29, 26, 25, 21, 19, 18, 17, 17, 16, 13, 11, 10, 6, 6, 5, 1]
+    bar [195, 176, 146, 145, 111, 102, 91, 69, 68, 54, 50, 46, 31, 26, 25, 21, 19, 18, 17, 17, 16, 13, 11, 10, 6, 6, 5, 1]
 ```
 
 ### Top sectors
@@ -112,7 +108,7 @@ xychart-beta
 | --- | --- | --- | --- | --- |
 | S52 | D18 | Pasir Ris, Tampines | 111 | 7.4% |
 | S73 | D25 | Admiralty, Woodlands, Kranji, Woodgrove | 87 | 5.8% |
-| S46 | D16 | Bedok, Upper East Coast, Eastwood, Kew Drive | 74 | 5.0% |
+| S46 | D16 | Bedok, Upper East Coast, Eastwood, Kew Drive | 74 | 4.9% |
 | S76 | D27 | Yishun, Sembawang | 73 | 4.9% |
 | S64 | D22 | Boon Lay, Jurong, Tuas | 67 | 4.5% |
 
@@ -122,11 +118,11 @@ All postal sectors, with the Singapore postal district each belongs to:
 | --- | --- | --- | --- | --- |
 | S52 | D18 | Pasir Ris, Tampines | 111 | 7.4% |
 | S73 | D25 | Admiralty, Woodlands, Kranji, Woodgrove | 87 | 5.8% |
-| S46 | D16 | Bedok, Upper East Coast, Eastwood, Kew Drive | 74 | 5.0% |
+| S46 | D16 | Bedok, Upper East Coast, Eastwood, Kew Drive | 74 | 4.9% |
 | S76 | D27 | Yishun, Sembawang | 73 | 4.9% |
 | S64 | D22 | Boon Lay, Jurong, Tuas | 67 | 4.5% |
 | S53 | D19 | Serangoon Gardens, Hougang, Punggol, Sengkang | 66 | 4.4% |
-| S51 | D18 | Pasir Ris, Tampines | 65 | 4.4% |
+| S51 | D18 | Pasir Ris, Tampines | 65 | 4.3% |
 | S68 | D23 | Hillview, Dairy Farm, Bukit Panjang, Choa Chu Kang | 58 | 3.9% |
 | S82 | D19 | Serangoon Gardens, Hougang, Punggol, Sengkang | 58 | 3.9% |
 | S54 | D19 | Serangoon Gardens, Hougang, Punggol, Sengkang | 52 | 3.5% |
@@ -149,10 +145,10 @@ All postal sectors, with the Singapore postal district each belongs to:
 | S38 | D14 | Kembangan, Eunos, Paya Lebar, Geylang | 17 | 1.1% |
 | S39 | D14 | Kembangan, Eunos, Paya Lebar, Geylang | 17 | 1.1% |
 | S23 | D09 | Orchard, Cairnhill, River Valley | 16 | 1.1% |
+| S44 | D15 | East Coast, Marine Parade, Katong, Joo Chiat, Amber Road | 16 | 1.1% |
 | S79 | D28 | Seletar, Yio Chu Kang | 16 | 1.1% |
 | S32 | D12 | Balestier, Toa Payoh, Serangoon | 15 | 1.0% |
 | S63 | D22 | Boon Lay, Jurong, Tuas | 15 | 1.0% |
-| S44 | D15 | East Coast, Marine Parade, Katong, Joo Chiat, Amber Road | 14 | 0.9% |
 | S41 | D14 | Kembangan, Eunos, Paya Lebar, Geylang | 13 | 0.9% |
 | S09 | D04 | Harbourfront, Telok Blangah, Sentosa | 12 | 0.8% |
 | S13 | D05 | Buona Vista, West Coast, Pasir Panjang, Clementi New Town | 12 | 0.8% |
@@ -202,7 +198,7 @@ All postal sectors, with the Singapore postal district each belongs to:
 | --- | --- |
 | Top 5 postal sectors | 412 (27.6%) |
 | Top 10 postal sectors | 711 (47.6%) |
-| Largest postal district | **D19** — 195 (13.1%) |
+| Largest postal district | **D19** — 195 (13.0%) |
 | Largest postcode | **698924** — 6 |
 | Average machines per postal code | 1.05 |
 
@@ -216,10 +212,10 @@ All postal sectors, with the Singapore postal district each belongs to:
 | Duplicate serial records | 0 |
 | Missing postal codes | 0 |
 | Unknown statuses | 0 |
-| Unknown opening hours | 483 |
+| Unknown opening hours | 485 |
 | Unmapped postal sectors | 0 |
 
-## History (215 snapshots · 2026-04-08 → 2026-12-31)
+## History (216 snapshots · 2026-04-08 → 2027-01-01)
 
 | Metric | Value |
 | --- | --- |
@@ -227,9 +223,9 @@ All postal sectors, with the Singapore postal district each belongs to:
 | Current snapshot | 1,493 |
 | Net change | +424 |
 | Growth since first snapshot | 39.7% |
-| Average net change | 1.97 locations per snapshot |
-| Average locations per snapshot | 1,222 |
-| Gross churn | 98.7% |
+| Average net change | 1.96 locations per snapshot |
+| Average locations per snapshot | 1,223 |
+| Gross churn | 100.7% |
 | Minimum | 1,069 (2026-04-08) |
 | Maximum | 1,494 (2026-12-29) |
 
@@ -240,9 +236,9 @@ All postal sectors, with the Singapore postal district each belongs to:
 
 | Metric | Total |
 | --- | --- |
-| Added | 737 |
-| Removed | 318 |
-| Changed | 12,923 |
+| Added | 748 |
+| Removed | 329 |
+| Changed | 12,925 |
 | No-change days | 59 |
 
 ### Machines over time
@@ -256,9 +252,9 @@ config:
 ---
 xychart-beta
     title "Snapshot count by month (end of month)"
-    x-axis ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
+    x-axis ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12", "2027-01"]
     y-axis "machines" 0 --> 1717
-    line [1069, 1090, 1152, 1206, 1283, 1375, 1473, 1484, 1493]
+    line [1069, 1090, 1152, 1206, 1283, 1375, 1473, 1484, 1493, 1493]
 ```
 
 ### Monthly change
@@ -272,9 +268,9 @@ config:
 ---
 xychart-beta
     title "Net change per month"
-    x-axis ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
+    x-axis ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12", "2027-01"]
     y-axis "machines" 0 --> 106
-    bar [0, 20, 62, 43, 75, 92, 77, 1, 5]
+    bar [0, 20, 62, 43, 75, 92, 77, 1, 5, 0]
 ```
 
 | Month | Start → End | Added | Removed | Net |
@@ -288,6 +284,7 @@ xychart-beta
 | 2026-10 | 1,396 → 1,473 | 102 | 4 | +77 |
 | 2026-11 | 1,483 → 1,484 | 18 | 7 | +1 |
 | 2026-12 | 1,488 → 1,493 | 125 | 116 | +5 |
+| 2027-01 | 1,493 → 1,493 | 11 | 11 | 0 |
 
 ### Most active days
 
@@ -299,7 +296,7 @@ xychart-beta
 | 2026-09-14 | 18 | 0 | 1,322 | 1,340 |
 | 2026-09-16 | 1 | 0 | 1,334 | 1,335 |
 
-**Retention:** 96.4% of the first snapshot's machines are still present (1031/1,069).
+**Retention:** 95.8% of the first snapshot's machines are still present (1024/1,069).
 
 ## Methodology
 
